@@ -22,7 +22,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 15,
                   "chance": 15,
@@ -42,7 +42,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 15,
                   "chance": 15,
@@ -62,7 +62,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 16,
                   "chance": 15,
@@ -82,7 +82,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 16,
                   "chance": 15,
@@ -109,7 +109,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 15,
                   "chance": 15,
@@ -129,7 +129,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 15,
                   "chance": 15,
@@ -149,7 +149,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 16,
                   "chance": 15,
@@ -169,7 +169,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 16,
                   "chance": 15,
@@ -206,7 +206,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 27,
                   "chance": 15,
@@ -219,7 +219,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 27,
                   "chance": 15,
@@ -232,7 +232,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 28,
                   "chance": 15,
@@ -252,7 +252,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 28,
                   "chance": 15,
@@ -264,6 +264,1510 @@
                   "maxLevel": 33,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 863,
+          "name": "bridge-field-area",
+          "displayName": "Bridge Field",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 887,
+        "name": "courageous-cavern",
+        "displayName": "Courageous Cavern",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1526,
+          "name": "courageous-cavern-max-den-e",
+          "displayName": "Courageous Cavern (Max Den E)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 892,
+        "name": "east-lake-axewell",
+        "displayName": "East Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 875,
+          "name": "east-lake-axewell-area",
+          "displayName": "East Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1490,
+          "name": "fields-of-honor-max-den-g",
+          "displayName": "Fields of Honor (Max Den G)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 913,
+        "name": "lake-of-outrage",
+        "displayName": "Lake of Outrage",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 900,
+          "name": "lake-of-outrage-area",
+          "displayName": "Lake of Outrage",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 1200,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 1200,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 917,
+        "name": "max-lair",
+        "displayName": "Max Lair",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 905,
+          "name": "max-lair-area",
+          "displayName": "Max Lair",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 921,
+        "name": "north-lake-miloch",
+        "displayName": "North Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 909,
+          "name": "north-lake-miloch-area",
+          "displayName": "North Lake Miloch",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 932,
+        "name": "soothing-wetlands",
+        "displayName": "Soothing Wetlands",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1502,
+          "name": "soothing-wetlands-max-den-i",
+          "displayName": "Soothing Wetlands (Max Den I)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 933,
+        "name": "south-lake-miloch",
+        "displayName": "South Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 922,
+          "name": "south-lake-miloch-main",
+          "displayName": "South Lake Miloch (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 1000,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 1000,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 949,
+        "name": "west-lake-axewell",
+        "displayName": "West Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 943,
+          "name": "west-lake-axewell-area",
+          "displayName": "West Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
                 }
               ]
             }
@@ -621,7 +2125,7 @@
       "areas": [
         {
           "id": 821,
-          "name": "johto-safari-zone-zone-rocky-beach",
+          "name": "johto-safari-zone-rocky-beach",
           "displayName": "Safari Zone Rocky Beach",
           "versions": [
             {
@@ -633,28 +2137,36 @@
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 38,
                   "maxLevel": 38,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             },
@@ -667,28 +2179,36 @@
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 38,
                   "maxLevel": 38,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             }
@@ -696,88 +2216,162 @@
         },
         {
           "id": 818,
-          "name": "johto-safari-zone-zone-swamp",
+          "name": "johto-safari-zone-swamp",
           "displayName": "Safari Zone Swamp",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 60,
+              "maxChance": 90,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "good-rod",
+                  "minLevel": 27,
+                  "maxLevel": 27,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-6"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "surf",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-4"
+                  ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 60,
+              "maxChance": 90,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "good-rod",
+                  "minLevel": 27,
+                  "maxLevel": 27,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-6"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "surf",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-4"
+                  ]
                 }
               ]
             }

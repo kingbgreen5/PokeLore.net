@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 29,
                   "maxLevel": 32,
                   "chance": 15,
@@ -35,7 +35,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 29,
                   "maxLevel": 32,
                   "chance": 15,
@@ -134,7 +134,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 29,
                   "maxLevel": 32,
                   "chance": 15,
@@ -147,11 +147,1047 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 29,
                   "maxLevel": 32,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 878,
+        "name": "axews-eye",
+        "displayName": "Axew's Eye",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 858,
+          "name": "axews-eye-area",
+          "displayName": "Axew's Eye",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 36,
+                  "maxLevel": 40,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 36,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 36,
+                  "maxLevel": 40,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 36,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1432,
+          "name": "bridge-field-max-den-a",
+          "displayName": "Bridge Field (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 873,
+          "name": "dusty-bowl-area",
+          "displayName": "Dusty Bowl",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 820,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 820,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 892,
+        "name": "east-lake-axewell",
+        "displayName": "East Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 875,
+          "name": "east-lake-axewell-area",
+          "displayName": "East Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 903,
+        "name": "giants-seat",
+        "displayName": "Giant's Seat",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 890,
+          "name": "giants-seat-area",
+          "displayName": "Giant's Seat",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 310,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 30,
+                  "maxLevel": 35,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 30,
+                  "maxLevel": 35,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 310,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 30,
+                  "maxLevel": 35,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 30,
+                  "maxLevel": 35,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 917,
+        "name": "max-lair",
+        "displayName": "Max Lair",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 905,
+          "name": "max-lair-area",
+          "displayName": "Max Lair",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 928,
+        "name": "rolling-fields",
+        "displayName": "Rolling Fields",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 916,
+          "name": "rolling-fields-main",
+          "displayName": "Rolling Fields (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 1000,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 1000,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 31,
+                  "maxLevel": 31,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1385,
+          "name": "rolling-fields-max-den-b",
+          "displayName": "Rolling Fields (Max Den B)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
                 }
               ]
             }

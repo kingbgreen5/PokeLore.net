@@ -1,0 +1,73 @@
+{
+  "pokemon": {
+    "id": 189,
+    "name": "jumpluff"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 819,
+          "name": "johto-safari-zone-marshland",
+          "displayName": "Safari Zone Marshland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-5"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-5"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,198 @@
   "locations": [
     {
       "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1437,
+          "name": "bridge-field-max-den-f",
+          "displayName": "Bridge Field (Max Den F)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1459,
+          "name": "dusty-bowl-max-den-b",
+          "displayName": "Dusty Bowl (Max Den B)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 902,
+        "name": "giants-mirror",
+        "displayName": "Giant's Mirror",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1470,
+          "name": "giants-mirror-max-den-d",
+          "displayName": "Giant's Mirror (Max Den D)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 913,
+        "name": "lake-of-outrage",
+        "displayName": "Lake of Outrage",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 900,
+          "name": "lake-of-outrage-area",
+          "displayName": "Lake of Outrage",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 8,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 55,
+                  "maxLevel": 58,
+                  "chance": 2,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 2,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 50,
+                  "maxLevel": 52,
+                  "chance": 2,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 2,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 657,
         "name": "kalos-victory-road",
         "displayName": "Victory Road",

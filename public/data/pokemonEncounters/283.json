@@ -202,6 +202,46 @@
           "displayName": "Road 102",
           "versions": [
             {
+              "version": "alpha-sapphire",
+              "maxChance": 16,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 15,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 1,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "omega-ruby",
+              "maxChance": 16,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 15,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 1,
+                  "conditions": []
+                }
+              ]
+            },
+            {
               "version": "ruby",
               "maxChance": 2,
               "encounters": [
@@ -452,6 +492,127 @@
                   "maxLevel": 25,
                   "chance": 1,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 817,
+          "name": "johto-safari-zone-forest",
+          "displayName": "Safari Zone Forest",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-24"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-24"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 815,
+          "name": "johto-safari-zone-plains",
+          "displayName": "Safari Zone Plains",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-28"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-28"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 824,
+          "name": "johto-safari-zone-wetland",
+          "displayName": "Safari Zone Wetland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-6"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-6"
+                  ]
                 }
               ]
             }

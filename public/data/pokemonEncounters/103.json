@@ -6,6 +6,831 @@
   "locations": [
     {
       "location": {
+        "id": 884,
+        "name": "challenge-beach",
+        "displayName": "Challenge Beach",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1514,
+          "name": "challenge-beach-max-den-f",
+          "displayName": "Challenge Beach (Max Den F)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 894,
+        "name": "forest-of-focus",
+        "displayName": "Forest of Focus",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1503,
+          "name": "forest-of-focus-max-den-a",
+          "displayName": "Forest of Focus (Max Den A)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 911,
+        "name": "insular-sea",
+        "displayName": "Insular Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 898,
+          "name": "insular-sea-area",
+          "displayName": "Insular Sea",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 917,
+        "name": "max-lair",
+        "displayName": "Max Lair",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 905,
+          "name": "max-lair-area",
+          "displayName": "Max Lair",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 932,
+        "name": "soothing-wetlands",
+        "displayName": "Soothing Wetlands",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1499,
+          "name": "soothing-wetlands-max-den-f",
+          "displayName": "Soothing Wetlands (Max Den F)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 937,
+        "name": "stepping-stone-sea",
+        "displayName": "Stepping-Stone Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1553,
+          "name": "stepping-stone-sea-max-den-e",
+          "displayName": "Stepping-Stone Sea (Max Den E)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 943,
+        "name": "training-lowlands",
+        "displayName": "Training Lowlands",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1533,
+          "name": "training-lowlands-max-den-b",
+          "displayName": "Training Lowlands (Max Den B)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1538,
+          "name": "training-lowlands-max-den-g",
+          "displayName": "Training Lowlands (Max Den G)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 950,
+        "name": "workout-sea",
+        "displayName": "Workout Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 944,
+          "name": "workout-sea-area",
+          "displayName": "Workout Sea",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 157,
         "name": "kanto-route-23",
         "displayName": "Route 23",

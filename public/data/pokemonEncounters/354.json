@@ -233,6 +233,142 @@
     },
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 819,
+          "name": "johto-safari-zone-marshland",
+          "displayName": "Safari Zone Marshland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-49"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 652,
+        "name": "pokemon-village",
+        "displayName": "Pokémon Village",
+        "region": "kalos"
+      },
+      "areas": [
+        {
+          "id": 747,
+          "name": "pokemon-village-area",
+          "displayName": "Pokemon Village",
+          "versions": [
+            {
+              "version": "x",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "trash-can-ambush",
+                  "minLevel": 46,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "trash-can-type-thursday"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "y",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "trash-can-ambush",
+                  "minLevel": 46,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "trash-can-type-thursday"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 1112,
         "name": "citadark-isle",
         "displayName": "Citadark Isle",

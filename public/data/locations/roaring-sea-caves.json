@@ -6,15 +6,1389 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 224,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 914,
       "name": "roaring-sea-caves-area",
-      "displayName": "Roaring Sea Caves Area",
+      "displayName": "Roaring-Sea Caves",
       "gameIndex": 0,
       "encounterMethodRates": [],
-      "pokemonEncounters": []
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 41,
+            "name": "zubat",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/41.png",
+            "types": [
+              "poison",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 42,
+            "name": "golbat",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/42.png",
+            "types": [
+              "poison",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 129,
+            "name": "magikarp",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 138,
+            "name": "omanyte",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/138.png",
+            "types": [
+              "rock",
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 184,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 139,
+            "name": "omastar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/139.png",
+            "types": [
+              "rock",
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 140,
+            "name": "kabuto",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/140.png",
+            "types": [
+              "rock",
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 184,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 141,
+            "name": "kabutops",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/141.png",
+            "types": [
+              "rock",
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 221,
+            "name": "piloswine",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/221.png",
+            "types": [
+              "ice",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 246,
+            "name": "larvitar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/246.png",
+            "types": [
+              "rock",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 248,
+            "name": "tyranitar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/248.png",
+            "types": [
+              "rock",
+              "dark"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 339,
+            "name": "barboach",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png",
+            "types": [
+              "water",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 349,
+            "name": "feebas",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/349.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 8,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 8,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 447,
+            "name": "riolu",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/447.png",
+            "types": [
+              "fighting"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 448,
+            "name": "lucario",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/448.png",
+            "types": [
+              "fighting",
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 531,
+            "name": "audino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 1,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 1,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 550,
+            "name": "basculin-red-striped",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/550.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 583,
+            "name": "vanillish",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/583.png",
+            "types": [
+              "ice"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 38,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 38,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 633,
+            "name": "deino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/633.png",
+            "types": [
+              "dark",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 635,
+            "name": "hydreigon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/635.png",
+            "types": [
+              "dark",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 703,
+            "name": "carbink",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/703.png",
+            "types": [
+              "rock",
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 24,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 24,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10016,
+            "name": "basculin-blue-striped",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10016.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-raining"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-thunderstorm"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

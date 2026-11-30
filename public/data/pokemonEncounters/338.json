@@ -6,6 +6,143 @@
   "locations": [
     {
       "location": {
+        "id": 1041,
+        "name": "giants-cap",
+        "displayName": "Giant's Cap",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 886,
+          "name": "giants-cap-area-2",
+          "displayName": "Giant's Cap (Area 2)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "overworld-dirt",
+                  "minLevel": 41,
+                  "maxLevel": 44,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-dirt",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 875,
+        "name": "galar-route-8",
+        "displayName": "Route 8",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 851,
+          "name": "galar-route-8-main",
+          "displayName": "Route 8 (Main)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 39,
+                  "maxLevel": 41,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 938,
+        "name": "stony-wilderness",
+        "displayName": "Stony Wilderness",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1451,
+          "name": "stony-wilderness-max-den-k",
+          "displayName": "Stony Wilderness (Max Den K)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 25,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 947,
+        "name": "watchtower-ruins",
+        "displayName": "Watchtower Ruins",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1404,
+          "name": "watchtower-ruins-max-den-a",
+          "displayName": "Watchtower Ruins (Max Den A)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 25,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 435,
         "name": "meteor-falls",
         "displayName": "Meteor Falls",
@@ -447,6 +584,95 @@
                   "maxLevel": 39,
                   "chance": 5,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 822,
+          "name": "johto-safari-zone-wasteland",
+          "displayName": "Safari Zone Wasteland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-42"
+                  ]
                 }
               ]
             }

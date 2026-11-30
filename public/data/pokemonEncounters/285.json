@@ -109,6 +109,55 @@
     },
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 823,
+          "name": "johto-safari-zone-savannah",
+          "displayName": "Safari Zone Savannah",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-35",
+                    "johto-safari-blocks-plains-min-12"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-35",
+                    "johto-safari-blocks-plains-min-12"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 155,
         "name": "viridian-forest",
         "displayName": "Viridian Forest",

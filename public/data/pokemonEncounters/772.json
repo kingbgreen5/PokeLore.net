@@ -89,6 +89,53 @@
           ]
         }
       ]
+    },
+    {
+      "location": {
+        "id": 881,
+        "name": "galar-battle-tower",
+        "displayName": "Battle Tower",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 861,
+          "name": "galar-battle-tower-area",
+          "displayName": "Battle Tower",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

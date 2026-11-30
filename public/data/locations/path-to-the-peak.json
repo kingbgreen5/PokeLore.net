@@ -6,15 +6,4646 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 218,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 911,
       "name": "path-to-the-peak-area",
-      "displayName": "Path To The Peak Area",
+      "displayName": "Path to the Peak",
       "gameIndex": 0,
       "encounterMethodRates": [],
-      "pokemonEncounters": []
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 333,
+            "name": "swablu",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/333.png",
+            "types": [
+              "normal",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 334,
+            "name": "altaria",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/334.png",
+            "types": [
+              "dragon",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 359,
+            "name": "absol",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/359.png",
+            "types": [
+              "dark"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 110,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 110,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 373,
+            "name": "salamence",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+            "types": [
+              "dragon",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 445,
+            "name": "garchomp",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+            "types": [
+              "dragon",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 68,
+                  "maxLevel": 68,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 531,
+            "name": "audino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 6,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 6,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 1,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 621,
+            "name": "druddigon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png",
+            "types": [
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 872,
+            "name": "snom",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/872.png",
+            "types": [
+              "ice",
+              "bug"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 114,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 114,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 19,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 873,
+            "name": "frosmoth",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/873.png",
+            "types": [
+              "ice",
+              "bug"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 1040,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 80,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 80,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 1040,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 80,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 80,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-intense-sun"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-normal"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1596,
+      "name": "path-to-the-peak-max-den-a",
+      "displayName": "Path to the Peak (Max Den A)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 225,
+            "name": "delibird",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+            "types": [
+              "ice",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 304,
+            "name": "aron",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/304.png",
+            "types": [
+              "steel",
+              "rock"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 235,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 235,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 305,
+            "name": "lairon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/305.png",
+            "types": [
+              "steel",
+              "rock"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 95,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 95,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 306,
+            "name": "aggron",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/306.png",
+            "types": [
+              "steel",
+              "rock"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 374,
+            "name": "beldum",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/374.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 375,
+            "name": "metang",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 376,
+            "name": "metagross",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 531,
+            "name": "audino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 632,
+            "name": "durant",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/632.png",
+            "types": [
+              "bug",
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 823,
+            "name": "corviknight",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+            "types": [
+              "flying",
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 863,
+            "name": "perrserker",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/863.png",
+            "types": [
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 50,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 50,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 879,
+            "name": "copperajah",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/879.png",
+            "types": [
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10161,
+            "name": "meowth-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10161.png",
+            "types": [
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10224,
+            "name": "copperajah-gmax",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10224.png",
+            "types": [
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1597,
+      "name": "path-to-the-peak-max-den-b",
+      "displayName": "Path to the Peak (Max Den B)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 147,
+            "name": "dratini",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/147.png",
+            "types": [
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 149,
+            "name": "dragonite",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/149.png",
+            "types": [
+              "dragon",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 225,
+            "name": "delibird",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+            "types": [
+              "ice",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 371,
+            "name": "bagon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/371.png",
+            "types": [
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 185,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 372,
+            "name": "shelgon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/372.png",
+            "types": [
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 373,
+            "name": "salamence",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/373.png",
+            "types": [
+              "dragon",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 85,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 443,
+            "name": "gible",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/443.png",
+            "types": [
+              "dragon",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 185,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 444,
+            "name": "gabite",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/444.png",
+            "types": [
+              "dragon",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 445,
+            "name": "garchomp",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/445.png",
+            "types": [
+              "dragon",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 85,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 531,
+            "name": "audino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 621,
+            "name": "druddigon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/621.png",
+            "types": [
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 125,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 125,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 696,
+            "name": "tyrunt",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/696.png",
+            "types": [
+              "rock",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 697,
+            "name": "tyrantrum",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/697.png",
+            "types": [
+              "rock",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 776,
+            "name": "turtonator",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/776.png",
+            "types": [
+              "fire",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 780,
+            "name": "drampa",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/780.png",
+            "types": [
+              "normal",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 884,
+            "name": "duraludon",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/884.png",
+            "types": [
+              "steel",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10225,
+            "name": "duraludon-gmax",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10225.png",
+            "types": [
+              "steel",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1598,
+      "name": "path-to-the-peak-max-den-c",
+      "displayName": "Path to the Peak (Max Den C)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 225,
+            "name": "delibird",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/225.png",
+            "types": [
+              "ice",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 343,
+            "name": "baltoy",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/343.png",
+            "types": [
+              "ground",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 344,
+            "name": "claydol",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/344.png",
+            "types": [
+              "ground",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 375,
+            "name": "metang",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/375.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 376,
+            "name": "metagross",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/376.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 436,
+            "name": "bronzor",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/436.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 437,
+            "name": "bronzong",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/437.png",
+            "types": [
+              "steel",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 439,
+            "name": "mime-jr",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/439.png",
+            "types": [
+              "psychic",
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 531,
+            "name": "audino",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/531.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 574,
+            "name": "gothita",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/574.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 575,
+            "name": "gothorita",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/575.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 576,
+            "name": "gothitelle",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/576.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 577,
+            "name": "solosis",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/577.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 578,
+            "name": "duosion",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/578.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 579,
+            "name": "reuniclus",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/579.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 866,
+            "name": "mr-rime",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/866.png",
+            "types": [
+              "ice",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 876,
+            "name": "indeedee-male",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/876.png",
+            "types": [
+              "psychic",
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 205,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10162,
+            "name": "ponyta-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10162.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10163,
+            "name": "rapidash-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10163.png",
+            "types": [
+              "psychic",
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10164,
+            "name": "slowpoke-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10164.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10168,
+            "name": "mr-mime-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10168.png",
+            "types": [
+              "ice",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10186,
+            "name": "indeedee-female",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10186.png",
+            "types": [
+              "psychic",
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 205,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

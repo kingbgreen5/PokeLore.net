@@ -329,6 +329,968 @@
     },
     {
       "location": {
+        "id": 882,
+        "name": "brawlers-cave",
+        "displayName": "Brawlers' Cave",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1517,
+          "name": "brawlers-cave-max-den-a",
+          "displayName": "Brawlers' Cave (Max Den A)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 884,
+        "name": "challenge-beach",
+        "displayName": "Challenge Beach",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 864,
+          "name": "challenge-beach-area",
+          "displayName": "Challenge Beach",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 624,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 624,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 10,
+                  "maxLevel": 15,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 56,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 36,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1513,
+          "name": "challenge-beach-max-den-e",
+          "displayName": "Challenge Beach (Max Den E)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 887,
+        "name": "courageous-cavern",
+        "displayName": "Courageous Cavern",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1523,
+          "name": "courageous-cavern-max-den-b",
+          "displayName": "Courageous Cavern (Max Den B)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1488,
+          "name": "fields-of-honor-max-den-e",
+          "displayName": "Fields of Honor (Max Den E)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 894,
+        "name": "forest-of-focus",
+        "displayName": "Forest of Focus",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1504,
+          "name": "forest-of-focus-max-den-b",
+          "displayName": "Forest of Focus (Max Den B)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 908,
+        "name": "honeycalm-sea",
+        "displayName": "Honeycalm Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1565,
+          "name": "honeycalm-sea-max-den-c",
+          "displayName": "Honeycalm Sea (Max Den C)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 65,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 937,
+        "name": "stepping-stone-sea",
+        "displayName": "Stepping-Stone Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1549,
+          "name": "stepping-stone-sea-max-den-a",
+          "displayName": "Stepping-Stone Sea (Max Den A)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 45,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 446,
         "name": "new-mauville",
         "displayName": "New Mauville",
@@ -697,7 +1659,7 @@
       "areas": [
         {
           "id": 813,
-          "name": "johto-safari-zone-zone-peak",
+          "name": "johto-safari-zone-peak",
           "displayName": "Safari Zone Peak",
           "versions": [
             {
@@ -710,7 +1672,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -719,7 +1682,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -728,7 +1692,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -737,7 +1702,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -746,7 +1712,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -755,7 +1722,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -770,7 +1738,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -779,7 +1748,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -788,7 +1758,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -797,7 +1768,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -806,7 +1778,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -815,7 +1788,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -824,7 +1798,7 @@
         },
         {
           "id": 822,
-          "name": "johto-safari-zone-zone-wasteland",
+          "name": "johto-safari-zone-wasteland",
           "displayName": "Safari Zone Wasteland",
           "versions": [
             {
@@ -837,7 +1811,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -846,7 +1821,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -855,7 +1831,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -864,7 +1841,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -873,7 +1851,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -882,7 +1861,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -891,7 +1871,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -900,7 +1881,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -909,7 +1891,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -924,7 +1907,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -933,7 +1917,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -942,7 +1927,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -951,7 +1937,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -960,7 +1947,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -969,7 +1957,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -978,7 +1967,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -987,7 +1977,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -996,7 +1987,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]

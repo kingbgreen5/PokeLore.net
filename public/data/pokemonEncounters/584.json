@@ -22,7 +22,7 @@
               "maxChance": 1,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 42,
                   "maxLevel": 45,
                   "chance": 1,
@@ -35,11 +35,1845 @@
               "maxChance": 1,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 42,
                   "maxLevel": 45,
                   "chance": 1,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 879,
+        "name": "ballimere-lake",
+        "displayName": "Ballimere Lake",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 859,
+          "name": "ballimere-lake-area",
+          "displayName": "Ballimere Lake",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 863,
+          "name": "bridge-field-area",
+          "displayName": "Bridge Field",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 800,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1463,
+          "name": "dusty-bowl-max-den-f",
+          "displayName": "Dusty Bowl (Max Den F)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 892,
+        "name": "east-lake-axewell",
+        "displayName": "East Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 875,
+          "name": "east-lake-axewell-area",
+          "displayName": "East Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 896,
+        "name": "frigid-sea",
+        "displayName": "Frigid Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1629,
+          "name": "frigid-sea-max-den-a",
+          "displayName": "Frigid Sea (Max Den A)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1634,
+          "name": "frigid-sea-max-den-f",
+          "displayName": "Frigid Sea (Max Den F)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1642,
+          "name": "frigid-sea-max-den-n",
+          "displayName": "Frigid Sea (Max Den N)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 897,
+        "name": "frostpoint-field",
+        "displayName": "Frostpoint Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 881,
+          "name": "frostpoint-field-area",
+          "displayName": "Frostpoint Field",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 900,
+        "name": "giants-bed",
+        "displayName": "Giant's Bed",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 884,
+          "name": "giants-bed-area",
+          "displayName": "Giant's Bed",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1617,
+          "name": "giants-bed-max-den-o",
+          "displayName": "Giant's Bed (Max Den O)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1619,
+          "name": "giants-bed-max-den-q",
+          "displayName": "Giant's Bed (Max Den Q)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 75,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1041,
+        "name": "giants-cap",
+        "displayName": "Giant's Cap",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1455,
+          "name": "giants-cap-max-den-c",
+          "displayName": "Giant's Cap (Max Den C)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 903,
+        "name": "giants-seat",
+        "displayName": "Giant's Seat",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1418,
+          "name": "giants-seat-max-den-a",
+          "displayName": "Giant's Seat (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 906,
+        "name": "hammerlocke-hills",
+        "displayName": "Hammerlocke Hills",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1482,
+          "name": "hammerlocke-hills-max-den-g",
+          "displayName": "Hammerlocke Hills (Max Den G)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 913,
+        "name": "lake-of-outrage",
+        "displayName": "Lake of Outrage",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 900,
+          "name": "lake-of-outrage-area",
+          "displayName": "Lake of Outrage",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 490,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 55,
+                  "maxLevel": 58,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 55,
+                  "maxLevel": 58,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 490,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 55,
+                  "maxLevel": 58,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 55,
+                  "maxLevel": 58,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 877,
+        "name": "galar-route-10",
+        "displayName": "Route 10",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 857,
+          "name": "galar-route-10-near-station",
+          "displayName": "Route 10 (Near Station)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 931,
+        "name": "snowslide-slope",
+        "displayName": "Snowslide Slope",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 920,
+          "name": "snowslide-slope-area",
+          "displayName": "Snowslide Slope",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 67,
+                  "maxLevel": 67,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 933,
+        "name": "south-lake-miloch",
+        "displayName": "South Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 922,
+          "name": "south-lake-miloch-main",
+          "displayName": "South Lake Miloch (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 938,
+        "name": "stony-wilderness",
+        "displayName": "Stony Wilderness",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1444,
+          "name": "stony-wilderness-max-den-d",
+          "displayName": "Stony Wilderness (Max Den D)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 45,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 949,
+        "name": "west-lake-axewell",
+        "displayName": "West Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 943,
+          "name": "west-lake-axewell-area",
+          "displayName": "West Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 46,
+                  "maxLevel": 46,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
                 }
               ]
             }

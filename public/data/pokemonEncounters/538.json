@@ -6,6 +6,419 @@
   "locations": [
     {
       "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 863,
+          "name": "bridge-field-area",
+          "displayName": "Bridge Field",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 884,
+        "name": "challenge-beach",
+        "displayName": "Challenge Beach",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1516,
+          "name": "challenge-beach-max-den-h",
+          "displayName": "Challenge Beach (Max Den H)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 885,
+        "name": "challenge-road",
+        "displayName": "Challenge Road",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1518,
+          "name": "challenge-road-max-den-a",
+          "displayName": "Challenge Road (Max Den A)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 886,
+        "name": "circhester",
+        "displayName": "Circhester",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 869,
+          "name": "circhester-area",
+          "displayName": "Circhester",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-vanillish"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1458,
+          "name": "dusty-bowl-max-den-a",
+          "displayName": "Dusty Bowl (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1491,
+          "name": "fields-of-honor-max-den-h",
+          "displayName": "Fields of Honor (Max Den H)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 902,
+        "name": "giants-mirror",
+        "displayName": "Giant's Mirror",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 889,
+          "name": "giants-mirror-main",
+          "displayName": "Giant's Mirror (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 908,
+        "name": "honeycalm-sea",
+        "displayName": "Honeycalm Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1564,
+          "name": "honeycalm-sea-max-den-b",
+          "displayName": "Honeycalm Sea (Max Den B)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 919,
         "name": "motostoke-outskirts",
         "displayName": "Motostoke Outskirts",
@@ -25,6 +438,155 @@
                   "method": "overworld",
                   "minLevel": 22,
                   "maxLevel": 26,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 920,
+        "name": "motostoke-riverbank",
+        "displayName": "Motostoke Riverbank",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 908,
+          "name": "motostoke-riverbank-area",
+          "displayName": "Motostoke Riverbank",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 921,
+        "name": "north-lake-miloch",
+        "displayName": "North Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1412,
+          "name": "north-lake-miloch-max-den-a",
+          "displayName": "North Lake Miloch (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1413,
+          "name": "north-lake-miloch-max-den-b",
+          "displayName": "North Lake Miloch (Max Den B)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 875,
+        "name": "galar-route-8",
+        "displayName": "Route 8",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 852,
+          "name": "galar-route-8-steamdrift-way",
+          "displayName": "Route 8 (Steamdrift Way)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 39,
+                  "maxLevel": 43,
                   "chance": 5,
                   "conditions": []
                 }

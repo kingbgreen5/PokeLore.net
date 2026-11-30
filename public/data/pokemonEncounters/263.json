@@ -6,6 +6,53 @@
   "locations": [
     {
       "location": {
+        "id": 1116,
+        "name": "isle-of-armor-caves",
+        "displayName": "Random caves across the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1376,
+          "name": "isle-of-armor-caves-area",
+          "displayName": "Random caves across the Isle of Armor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-zigzagoon-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-zigzagoon-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 438,
         "name": "petalburg-woods",
         "displayName": "Petalburg Woods",
@@ -102,13 +149,20 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 95,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -135,13 +189,20 @@
             },
             {
               "version": "omega-ruby",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 95,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -219,13 +280,27 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 60,
+              "maxChance": 90,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 60,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -259,13 +334,27 @@
             },
             {
               "version": "omega-ruby",
-              "maxChance": 60,
+              "maxChance": 90,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 60,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -329,13 +418,27 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 60,
+              "maxChance": 100,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 60,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -369,13 +472,27 @@
             },
             {
               "version": "omega-ruby",
-              "maxChance": 60,
+              "maxChance": 100,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 60,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -467,26 +584,82 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
-                  "minLevel": 2,
-                  "maxLevel": 2,
+                  "minLevel": 3,
+                  "maxLevel": 3,
                   "chance": 95,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 4,
+                  "maxLevel": 4,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 6,
+                  "maxLevel": 6,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
             },
             {
               "version": "omega-ruby",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
-                  "minLevel": 2,
-                  "maxLevel": 2,
+                  "minLevel": 3,
+                  "maxLevel": 3,
                   "chance": 95,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 4,
+                  "maxLevel": 4,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 6,
+                  "maxLevel": 6,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -500,7 +673,7 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
@@ -508,18 +681,74 @@
                   "maxLevel": 2,
                   "chance": 95,
                   "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 4,
+                  "maxLevel": 4,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
+                  "conditions": []
                 }
               ]
             },
             {
               "version": "omega-ruby",
-              "maxChance": 95,
+              "maxChance": 135,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 2,
                   "maxLevel": 2,
                   "chance": 95,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 2,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 4,
+                  "maxLevel": 4,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
                   "conditions": []
                 }
               ]
@@ -602,6 +831,32 @@
           "name": "hoenn-route-110-area",
           "displayName": "Road 110",
           "versions": [
+            {
+              "version": "alpha-sapphire",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "omega-ruby",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            },
             {
               "version": "ruby",
               "maxChance": 20,
@@ -1694,6 +1949,90 @@
                   "chance": 10,
                   "conditions": [
                     "radio-hoenn"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 815,
+          "name": "johto-safari-zone-plains",
+          "displayName": "Safari Zone Plains",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-15"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-15"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 823,
+          "name": "johto-safari-zone-savannah",
+          "displayName": "Safari Zone Savannah",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-10"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-10"
                   ]
                 }
               ]

@@ -6,6 +6,432 @@
   "locations": [
     {
       "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 873,
+          "name": "dusty-bowl-area",
+          "displayName": "Dusty Bowl",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1460,
+          "name": "dusty-bowl-max-den-c",
+          "displayName": "Dusty Bowl (Max Den C)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1465,
+          "name": "dusty-bowl-max-den-h",
+          "displayName": "Dusty Bowl (Max Den H)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 902,
+        "name": "giants-mirror",
+        "displayName": "Giant's Mirror",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1378,
+          "name": "giants-mirror-area-2",
+          "displayName": "Giant's Mirror (Area 2)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 42,
+                  "maxLevel": 47,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 873,
+        "name": "galar-route-6",
+        "displayName": "Route 6",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 849,
+          "name": "galar-route-6-area",
+          "displayName": "Route 6",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 814,
+          "name": "johto-safari-zone-desert",
+          "displayName": "Safari Zone Desert",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 43,
+                  "maxLevel": 43,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-28"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 43,
+                  "maxLevel": 43,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-28"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 615,
         "name": "kalos-route-9",
         "displayName": "Route 9",

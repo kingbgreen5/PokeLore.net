@@ -49,6 +49,55 @@
     },
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 813,
+          "name": "johto-safari-zone-peak",
+          "displayName": "Safari Zone Peak",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-56",
+                    "johto-safari-blocks-plains-min-28"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-56",
+                    "johto-safari-blocks-plains-min-28"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 375,
         "name": "pinwheel-forest",
         "displayName": "Pinwheel Forest",

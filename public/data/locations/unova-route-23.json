@@ -549,7 +549,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 65,
                   "maxLevel": 65,
                   "chance": 100,
@@ -564,7 +564,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 65,
                   "maxLevel": 65,
                   "chance": 100,
@@ -599,6 +599,13 @@
                 },
                 {
                   "method": "grass-spots",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
                   "minLevel": 49,
                   "maxLevel": 49,
                   "chance": 10,
@@ -609,6 +616,20 @@
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
+                  "minLevel": 51,
+                  "maxLevel": 51,
+                  "chance": 5,
                   "conditions": []
                 },
                 {
@@ -633,6 +654,13 @@
                 },
                 {
                   "method": "grass-spots",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
                   "minLevel": 49,
                   "maxLevel": 49,
                   "chance": 10,
@@ -643,6 +671,20 @@
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "grass-spots",
+                  "minLevel": 51,
+                  "maxLevel": 51,
+                  "chance": 5,
                   "conditions": []
                 },
                 {
@@ -923,7 +965,21 @@
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
                   "minLevel": 56,
                   "maxLevel": 56,
                   "chance": 100,
@@ -950,7 +1006,21 @@
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
                   "minLevel": 56,
                   "maxLevel": 56,
                   "chance": 100,
@@ -1351,7 +1421,7 @@
     {
       "id": 1352,
       "name": "unova-route-23-hidden-grotto",
-      "displayName": "Unova Route 23 (Hidden Grotto)",
+      "displayName": "Route 23 (Hidden Grotto)",
       "gameIndex": 128,
       "encounterMethodRates": [
         {

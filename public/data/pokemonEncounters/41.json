@@ -542,7 +542,7 @@
               "maxChance": 90,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 15,
                   "maxLevel": 18,
                   "chance": 15,
@@ -569,7 +569,7 @@
               "maxChance": 90,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 15,
                   "maxLevel": 18,
                   "chance": 15,
@@ -725,6 +725,1203 @@
                   "minLevel": 8,
                   "maxLevel": 11,
                   "chance": 35,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 879,
+        "name": "ballimere-lake",
+        "displayName": "Ballimere Lake",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1644,
+          "name": "ballimere-lake-max-den-b",
+          "displayName": "Ballimere Lake (Max Den B)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1645,
+          "name": "ballimere-lake-max-den-c",
+          "displayName": "Ballimere Lake (Max Den C)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1650,
+          "name": "ballimere-lake-max-den-h",
+          "displayName": "Ballimere Lake (Max Den H)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 891,
+        "name": "dyna-tree-hill",
+        "displayName": "Dyna Tree Hill",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1602,
+          "name": "dyna-tree-hill-max-den-a",
+          "displayName": "Dyna Tree Hill (Max Den A)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 896,
+        "name": "frigid-sea",
+        "displayName": "Frigid Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1635,
+          "name": "frigid-sea-max-den-g",
+          "displayName": "Frigid Sea (Max Den G)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1641,
+          "name": "frigid-sea-max-den-m",
+          "displayName": "Frigid Sea (Max Den M)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 897,
+        "name": "frostpoint-field",
+        "displayName": "Frostpoint Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1581,
+          "name": "frostpoint-field-max-den-b",
+          "displayName": "Frostpoint Field (Max Den B)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 900,
+        "name": "giants-bed",
+        "displayName": "Giant's Bed",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1605,
+          "name": "giants-bed-max-den-c",
+          "displayName": "Giant's Bed (Max Den C)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1613,
+          "name": "giants-bed-max-den-k",
+          "displayName": "Giant's Bed (Max Den K)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 155,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 40,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1623,
+          "name": "giants-bed-max-den-u",
+          "displayName": "Giant's Bed (Max Den U)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 180,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 60,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 914,
+        "name": "lakeside-cave",
+        "displayName": "Lakeside Cave",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 901,
+          "name": "lakeside-cave-area",
+          "displayName": "Lakeside Cave",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 926,
+        "name": "roaring-sea-caves",
+        "displayName": "Roaring-Sea Caves",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 914,
+          "name": "roaring-sea-caves-area",
+          "displayName": "Roaring-Sea Caves",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 944,
+        "name": "tunnel-to-the-top",
+        "displayName": "Tunnel to the Top",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 938,
+          "name": "tunnel-to-the-top-area",
+          "displayName": "Tunnel to the Top",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 140,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
                   "conditions": []
                 }
               ]
@@ -5105,7 +6302,7 @@
       "areas": [
         {
           "id": 820,
-          "name": "johto-safari-zone-zone-mountain",
+          "name": "johto-safari-zone-mountain",
           "displayName": "Safari Zone Mountain",
           "versions": [
             {
@@ -5118,7 +6315,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5127,7 +6325,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5136,7 +6335,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -5151,7 +6351,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5160,7 +6361,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5169,7 +6371,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -5178,7 +6381,7 @@
         },
         {
           "id": 821,
-          "name": "johto-safari-zone-zone-rocky-beach",
+          "name": "johto-safari-zone-rocky-beach",
           "displayName": "Safari Zone Rocky Beach",
           "versions": [
             {
@@ -5191,7 +6394,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5200,7 +6404,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5209,7 +6414,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -5224,7 +6430,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5233,7 +6440,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5242,7 +6450,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -5251,7 +6460,7 @@
         },
         {
           "id": 823,
-          "name": "johto-safari-zone-zone-savannah",
+          "name": "johto-safari-zone-savannah",
           "displayName": "Safari Zone Savannah",
           "versions": [
             {
@@ -5264,7 +6473,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5273,7 +6483,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5282,7 +6493,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -5297,7 +6509,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5306,7 +6519,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -5315,7 +6529,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]

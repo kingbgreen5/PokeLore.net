@@ -6,15 +6,696 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 8,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
-      "id": 919,
-      "name": "slumbering-weald-area",
-      "displayName": "Slumbering Weald Area",
+      "id": 1369,
+      "name": "slumbering-weald-deep",
+      "displayName": "Slumbering Weald (Deep)",
       "gameIndex": 0,
       "encounterMethodRates": [],
-      "pokemonEncounters": []
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 12,
+            "name": "butterfree",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/12.png",
+            "types": [
+              "bug",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 129,
+            "name": "magikarp",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 339,
+            "name": "barboach",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/339.png",
+            "types": [
+              "water",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 340,
+            "name": "whiscash",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/340.png",
+            "types": [
+              "water",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "bubbling-spots",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 60,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 517,
+            "name": "munna",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/517.png",
+            "types": [
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 30,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 25,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 55,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 30,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 25,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 823,
+            "name": "corviknight",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/823.png",
+            "types": [
+              "flying",
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 25,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 25,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 826,
+            "name": "orbeetle",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/826.png",
+            "types": [
+              "bug",
+              "psychic"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 15,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 15,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 15,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 15,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10167,
+            "name": "weezing-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10167.png",
+            "types": [
+              "poison",
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 50,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 30,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 50,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 30,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 10180,
+            "name": "stunfisk-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10180.png",
+            "types": [
+              "ground",
+              "steel"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 105,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 105,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 47,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 919,
+      "name": "slumbering-weald-main",
+      "displayName": "Slumbering Weald (Entrance)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 163,
+            "name": "hoothoot",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/163.png",
+            "types": [
+              "normal",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 15,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 15,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 736,
+            "name": "grubbin",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/736.png",
+            "types": [
+              "bug"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 15,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 819,
+            "name": "skwovet",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/819.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 50,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 90,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 50,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 821,
+            "name": "rookidee",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/821.png",
+            "types": [
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 30,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 30,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 20,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 824,
+            "name": "blipbug",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/824.png",
+            "types": [
+              "bug"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

@@ -6,15 +6,63 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 56,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 892,
       "name": "hammerlocke-area",
-      "displayName": "Hammerlocke Area",
+      "displayName": "Hammerlocke",
       "gameIndex": 0,
       "encounterMethodRates": [],
-      "pokemonEncounters": []
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 175,
+            "name": "togepi",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/175.png",
+            "types": [
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 25,
+                  "maxLevel": 25,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-toxel"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 25,
+                  "maxLevel": 25,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-toxel"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

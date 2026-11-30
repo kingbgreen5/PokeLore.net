@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -35,11 +35,588 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1434,
+          "name": "bridge-field-max-den-c",
+          "displayName": "Bridge Field (Max Den C)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 889,
+        "name": "dappled-grove",
+        "displayName": "Dappled Grove",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 872,
+          "name": "dappled-grove-area",
+          "displayName": "Dappled Grove",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 110,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-intense-sun",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-sandstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1393,
+          "name": "dappled-grove-max-den-a",
+          "displayName": "Dappled Grove (Max Den A)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1395,
+          "name": "dappled-grove-max-den-c",
+          "displayName": "Dappled Grove (Max Den C)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1396,
+          "name": "dappled-grove-max-den-d",
+          "displayName": "Dappled Grove (Max Den D)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 60,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1397,
+          "name": "dappled-grove-max-den-e",
+          "displayName": "Dappled Grove (Max Den E)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1041,
+        "name": "giants-cap",
+        "displayName": "Giant's Cap",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 885,
+          "name": "giants-cap-main",
+          "displayName": "Giant's Cap (Main Area)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 903,
+        "name": "giants-seat",
+        "displayName": "Giant's Seat",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 890,
+          "name": "giants-seat-area",
+          "displayName": "Giant's Seat",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 33,
+                  "maxLevel": 38,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 33,
+                  "maxLevel": 38,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 30,
+                  "maxLevel": 35,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 15,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 928,
+        "name": "rolling-fields",
+        "displayName": "Rolling Fields",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 916,
+          "name": "rolling-fields-main",
+          "displayName": "Rolling Fields (Main Area)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 9,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-raining",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
                 }
               ]
             }
@@ -70,6 +647,112 @@
                   "maxLevel": 18,
                   "chance": 20,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 933,
+        "name": "south-lake-miloch",
+        "displayName": "South Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 922,
+          "name": "south-lake-miloch-main",
+          "displayName": "South Lake Miloch (Main Area)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-normal",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 938,
+        "name": "stony-wilderness",
+        "displayName": "Stony Wilderness",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1450,
+          "name": "stony-wilderness-max-den-j",
+          "displayName": "Stony Wilderness (Max Den J)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
                 }
               ]
             }
@@ -120,6 +803,113 @@
                   "maxLevel": 18,
                   "chance": 5,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 816,
+          "name": "johto-safari-zone-meadow",
+          "displayName": "Safari Zone Meadow",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-28"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-28"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-35"
+                  ]
                 }
               ]
             }

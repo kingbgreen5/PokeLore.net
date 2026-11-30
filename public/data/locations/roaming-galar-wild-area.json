@@ -1,0 +1,64 @@
+{
+  "id": 1117,
+  "name": "roaming-galar-wild-area",
+  "displayName": "Roaming Galar Wild Areas",
+  "region": {
+    "name": "galar",
+    "displayName": "Galar"
+  },
+  "gameIndices": [],
+  "areas": [
+    {
+      "id": 1380,
+      "name": "roaming-galar-wild-area-area",
+      "displayName": "Galar Wild Areas",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 10170,
+            "name": "zapdos-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10170.png",
+            "types": [
+              "fighting",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -35,7 +35,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -55,7 +55,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 18,
                   "maxLevel": 21,
                   "chance": 15,
@@ -75,7 +75,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 18,
                   "maxLevel": 21,
                   "chance": 15,
@@ -95,7 +95,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -108,7 +108,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -128,7 +128,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -141,7 +141,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 19,
                   "maxLevel": 22,
                   "chance": 15,
@@ -171,7 +171,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 9,
                   "maxLevel": 12,
                   "chance": 15,
@@ -191,7 +191,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 9,
                   "maxLevel": 12,
                   "chance": 15,
@@ -211,7 +211,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 12,
                   "chance": 15,
@@ -231,7 +231,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 9,
                   "maxLevel": 12,
                   "chance": 15,
@@ -327,7 +327,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 13,
                   "chance": 15,
@@ -347,7 +347,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 10,
                   "maxLevel": 13,
                   "chance": 15,
@@ -374,7 +374,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 3,
                   "maxLevel": 5,
                   "chance": 15,
@@ -394,7 +394,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 3,
                   "maxLevel": 5,
                   "chance": 15,
@@ -457,7 +457,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 13,
                   "maxLevel": 16,
                   "chance": 15,
@@ -477,7 +477,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 13,
                   "maxLevel": 16,
                   "chance": 15,
@@ -497,7 +497,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 13,
                   "maxLevel": 16,
                   "chance": 15,
@@ -517,7 +517,7 @@
               "maxChance": 25,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 13,
                   "maxLevel": 16,
                   "chance": 15,
@@ -529,6 +529,192 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1439,
+          "name": "bridge-field-max-den-h",
+          "displayName": "Bridge Field (Max Den H)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1440,
+          "name": "bridge-field-max-den-i",
+          "displayName": "Bridge Field (Max Den I)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 889,
+        "name": "dappled-grove",
+        "displayName": "Dappled Grove",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1394,
+          "name": "dappled-grove-max-den-b",
+          "displayName": "Dappled Grove (Max Den B)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 928,
+        "name": "rolling-fields",
+        "displayName": "Rolling Fields",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1389,
+          "name": "rolling-fields-max-den-f",
+          "displayName": "Rolling Fields (Max Den F)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
                 }
               ]
             }
@@ -572,6 +758,55 @@
                   "maxLevel": 5,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 933,
+        "name": "south-lake-miloch",
+        "displayName": "South Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1423,
+          "name": "south-lake-miloch-max-den-a",
+          "displayName": "South Lake Miloch (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
                 }
               ]
             }

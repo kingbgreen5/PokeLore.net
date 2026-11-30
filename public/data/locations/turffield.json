@@ -6,7 +6,12 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 34,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 939,
@@ -31,7 +36,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -44,11 +49,62 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1374,
+      "name": "turffield-gym",
+      "displayName": "Turffield (Gym)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 52,
+            "name": "meowth",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/52.png",
+            "types": [
+              "normal"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
                 }
               ]
             }

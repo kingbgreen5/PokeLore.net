@@ -89,6 +89,55 @@
           ]
         }
       ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 876,
+          "name": "fields-of-honor-area",
+          "displayName": "Fields of Honor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 100,
+                  "conditions": [
+                    "alolan-diglett-found-100",
+                    "starter-scorbunny"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 100,
+                  "conditions": [
+                    "alolan-diglett-found-100",
+                    "starter-scorbunny"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

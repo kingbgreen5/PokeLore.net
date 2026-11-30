@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -35,11 +35,58 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 818,
+          "name": "johto-safari-zone-swamp",
+          "displayName": "Safari Zone Swamp",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
                 }
               ]
             }

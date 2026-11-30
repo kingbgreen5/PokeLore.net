@@ -8,6 +8,10 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 6,
+      "generation": "generation-ii"
+    },
+    {
       "gameIndex": 128,
       "generation": "generation-iv"
     }
@@ -585,6 +589,49 @@
         },
         {
           "pokemon": {
+            "id": 95,
+            "name": "onix",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/95.png",
+            "types": [
+              "rock",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-bellsprout"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-bellsprout"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
             "id": 102,
             "name": "exeggcute",
             "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/102.png",
@@ -631,6 +678,24 @@
                   "maxLevel": 10,
                   "chance": 5,
                   "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 5,
+                  "conditions": [
                     "headbutt-tree-rare"
                   ]
                 }
@@ -665,6 +730,24 @@
                   "chance": 5,
                   "conditions": [
                     "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-rare"
                   ]
                 },
                 {
@@ -947,6 +1030,15 @@
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
                 }
               ]
             },
@@ -968,6 +1060,15 @@
                   "minLevel": 4,
                   "maxLevel": 5,
                   "chance": 50,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 15,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
@@ -1058,6 +1159,15 @@
                   "conditions": [
                     "headbutt-tree-common"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
                 }
               ]
             },
@@ -1065,6 +1175,15 @@
               "version": "soulsilver",
               "maxChance": 30,
               "encounters": [
+                {
+                  "method": "headbutt",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
                 {
                   "method": "headbutt",
                   "minLevel": 10,

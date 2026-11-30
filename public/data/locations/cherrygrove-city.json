@@ -8,6 +8,10 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 3,
+      "generation": "generation-ii"
+    },
+    {
       "gameIndex": 127,
       "generation": "generation-iv"
     }
@@ -682,6 +686,34 @@
                   "method": "super-rod",
                   "minLevel": 40,
                   "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
                   "chance": 20,
                   "conditions": []
                 }
@@ -850,6 +882,20 @@
                   "maxLevel": 40,
                   "chance": 10,
                   "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": []
                 }
               ]
             },
@@ -903,9 +949,27 @@
                 },
                 {
                   "method": "headbutt",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
                   "minLevel": 4,
                   "maxLevel": 5,
                   "chance": 10,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 4,
+                  "maxLevel": 5,
+                  "chance": 5,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
@@ -963,9 +1027,27 @@
                 },
                 {
                   "method": "headbutt",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
                   "minLevel": 4,
                   "maxLevel": 5,
                   "chance": 10,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 4,
+                  "maxLevel": 5,
+                  "chance": 5,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
@@ -1436,6 +1518,15 @@
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 4,
+                  "maxLevel": 5,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
                 }
               ]
             }
@@ -1456,6 +1547,15 @@
               "version": "heartgold",
               "maxChance": 30,
               "encounters": [
+                {
+                  "method": "headbutt",
+                  "minLevel": 4,
+                  "maxLevel": 5,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
                 {
                   "method": "headbutt",
                   "minLevel": 4,
@@ -1491,6 +1591,15 @@
                   "conditions": [
                     "headbutt-tree-common"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
                 }
               ]
             },
@@ -1498,6 +1607,15 @@
               "version": "soulsilver",
               "maxChance": 30,
               "encounters": [
+                {
+                  "method": "headbutt",
+                  "minLevel": 2,
+                  "maxLevel": 3,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
                 {
                   "method": "headbutt",
                   "minLevel": 2,
@@ -1669,6 +1787,13 @@
                   "conditions": [
                     "time-morning"
                   ]
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": []
                 },
                 {
                   "method": "super-rod",

@@ -530,6 +530,15 @@
                   "conditions": [
                     "radar-on"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 9,
+                  "maxLevel": 9,
+                  "chance": 1,
+                  "conditions": [
+                    "radar-on"
+                  ]
                 }
               ]
             },
@@ -551,6 +560,15 @@
                   "minLevel": 8,
                   "maxLevel": 8,
                   "chance": 10,
+                  "conditions": [
+                    "radar-on"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 9,
+                  "maxLevel": 9,
+                  "chance": 1,
                   "conditions": [
                     "radar-on"
                   ]
@@ -696,6 +714,15 @@
                   "maxLevel": 15,
                   "chance": 5,
                   "conditions": [
+                    "honey-tree-group-a"
+                  ]
+                },
+                {
+                  "method": "honey-tree",
+                  "minLevel": 5,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
                     "honey-tree-group-b"
                   ]
                 }
@@ -783,6 +810,15 @@
                   "conditions": [
                     "slot2-firered"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 9,
+                  "maxLevel": 9,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-firered"
+                  ]
                 }
               ]
             },
@@ -790,6 +826,15 @@
               "version": "pearl",
               "maxChance": 8,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 9,
+                  "maxLevel": 9,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-firered"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 9,
@@ -1046,6 +1091,15 @@
                   "conditions": [
                     "swarm-yes"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 20,
+                  "conditions": [
+                    "swarm-yes"
+                  ]
                 }
               ]
             },
@@ -1053,6 +1107,15 @@
               "version": "pearl",
               "maxChance": 40,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 20,
+                  "conditions": [
+                    "swarm-yes"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 7,
@@ -1971,7 +2034,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 22,
                   "maxLevel": 22,
                   "chance": 100,
@@ -1987,7 +2050,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 22,
                   "maxLevel": 22,
                   "chance": 100,
@@ -2003,7 +2066,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 15,
                   "maxLevel": 15,
                   "chance": 100,

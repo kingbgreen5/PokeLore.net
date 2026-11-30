@@ -107,6 +107,53 @@
     },
     {
       "location": {
+        "id": 1121,
+        "name": "kalos-berry-fields",
+        "displayName": "Kalos Berry Fields",
+        "region": "kalos"
+      },
+      "areas": [
+        {
+          "id": 1483,
+          "name": "kalos-berry-fields-area",
+          "displayName": "Kalos Berry Fields Area",
+          "versions": [
+            {
+              "version": "x",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "berry-trees",
+                  "minLevel": 14,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "berry-tree-type-green"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "y",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "berry-trees",
+                  "minLevel": 14,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "berry-tree-type-green"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 594,
         "name": "kalos-route-3",
         "displayName": "Route 3",

@@ -8,6 +8,10 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 16,
+      "generation": "generation-ii"
+    },
+    {
       "gameIndex": 131,
       "generation": "generation-iv"
     }
@@ -234,12 +238,42 @@
               ]
             },
             {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-drowzee"
+                  ]
+                }
+              ]
+            },
+            {
               "version": "silver",
               "maxChance": 100,
               "encounters": [
                 {
                   "method": "npc-trade",
                   "minLevel": 5,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-drowzee"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
                   "maxLevel": 100,
                   "chance": 100,
                   "conditions": [

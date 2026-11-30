@@ -1238,8 +1238,67 @@
       },
       "areas": [
         {
+          "id": 816,
+          "name": "johto-safari-zone-meadow",
+          "displayName": "Safari Zone Meadow",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-3"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-peak-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-peak-min-3"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
           "id": 813,
-          "name": "johto-safari-zone-zone-peak",
+          "name": "johto-safari-zone-peak",
           "displayName": "Safari Zone Peak",
           "versions": [
             {
@@ -1252,7 +1311,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1261,7 +1321,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1270,7 +1331,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1279,7 +1341,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1288,7 +1351,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1297,7 +1361,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1306,7 +1371,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1315,7 +1381,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1324,7 +1391,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -1339,7 +1407,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1348,7 +1417,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1357,7 +1427,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1366,7 +1437,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1375,7 +1447,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1384,7 +1457,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1393,7 +1467,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1402,7 +1477,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -1411,7 +1487,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -2503,7 +2580,7 @@
               "maxChance": 700,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 21,
                   "maxLevel": 21,
                   "chance": 100,
@@ -2516,7 +2593,7 @@
               "maxChance": 700,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 21,
                   "maxLevel": 21,
                   "chance": 100,
@@ -2529,20 +2606,7 @@
               "maxChance": 500,
               "encounters": [
                 {
-                  "method": "only-one",
-                  "minLevel": 21,
-                  "maxLevel": 21,
-                  "chance": 100,
-                  "conditions": []
-                }
-              ]
-            },
-            {
-              "version": "platinum",
-              "maxChance": 500,
-              "encounters": [
-                {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 21,
                   "maxLevel": 21,
                   "chance": 100,
@@ -2555,7 +2619,20 @@
               "maxChance": 700,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 21,
+                  "maxLevel": 21,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 500,
+              "encounters": [
+                {
+                  "method": "static",
                   "minLevel": 21,
                   "maxLevel": 21,
                   "chance": 100,

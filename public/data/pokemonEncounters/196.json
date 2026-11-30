@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 11,
                   "maxLevel": 14,
                   "chance": 15,
@@ -35,7 +35,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 11,
                   "maxLevel": 14,
                   "chance": 15,
@@ -48,7 +48,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 11,
                   "maxLevel": 14,
                   "chance": 15,
@@ -61,7 +61,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 11,
                   "maxLevel": 14,
                   "chance": 15,
@@ -91,7 +91,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -104,7 +104,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -117,7 +117,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -130,7 +130,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -150,7 +150,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -163,7 +163,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -176,7 +176,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
@@ -189,11 +189,325 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 14,
                   "maxLevel": 17,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 879,
+        "name": "ballimere-lake",
+        "displayName": "Ballimere Lake",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1653,
+          "name": "ballimere-lake-max-den-k",
+          "displayName": "Ballimere Lake (Max Den K)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 46,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 8,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 8,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 11,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 11,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 46,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 8,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 8,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 11,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-5-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 11,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 900,
+        "name": "giants-bed",
+        "displayName": "Giant's Bed",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 884,
+          "name": "giants-bed-area",
+          "displayName": "Giant's Bed",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 63,
+                  "maxLevel": 63,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 906,
+        "name": "hammerlocke-hills",
+        "displayName": "Hammerlocke Hills",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1476,
+          "name": "hammerlocke-hills-max-den-a",
+          "displayName": "Hammerlocke Hills (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 913,
+        "name": "lake-of-outrage",
+        "displayName": "Lake of Outrage",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 900,
+          "name": "lake-of-outrage-area",
+          "displayName": "Lake of Outrage",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 200,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 56,
+                  "maxLevel": 56,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-overcast",
+                    "story-progress-hall-of-fame"
+                  ]
                 }
               ]
             }

@@ -449,7 +449,7 @@
               "maxChance": 35,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 33,
                   "maxLevel": 36,
                   "chance": 15,
@@ -478,12 +478,12 @@
       "areas": [
         {
           "id": 814,
-          "name": "johto-safari-zone-zone-desert",
+          "name": "johto-safari-zone-desert",
           "displayName": "Safari Zone Desert",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 30,
+              "maxChance": 50,
               "encounters": [
                 {
                   "method": "walk",
@@ -491,7 +491,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -500,7 +501,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -509,14 +511,34 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-6"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 30,
+              "maxChance": 50,
               "encounters": [
                 {
                   "method": "walk",
@@ -524,7 +546,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -533,7 +556,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -542,7 +566,64 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-peak-min-6"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 813,
+          "name": "johto-safari-zone-peak",
+          "displayName": "Safari Zone Peak",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-5"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 44,
+                  "maxLevel": 44,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-5"
                   ]
                 }
               ]
@@ -551,7 +632,7 @@
         },
         {
           "id": 822,
-          "name": "johto-safari-zone-zone-wasteland",
+          "name": "johto-safari-zone-wasteland",
           "displayName": "Safari Zone Wasteland",
           "versions": [
             {
@@ -564,7 +645,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -573,7 +655,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -582,7 +665,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -597,7 +681,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -606,7 +691,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -615,7 +701,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -766,6 +853,49 @@
                   "conditions": [
                     "radio-off"
                   ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 657,
+        "name": "kalos-victory-road",
+        "displayName": "Victory Road",
+        "region": "kalos"
+      },
+      "areas": [
+        {
+          "id": 751,
+          "name": "kalos-victory-road-outside",
+          "displayName": "Victory Road (unknown area 327)",
+          "versions": [
+            {
+              "version": "x",
+              "maxChance": 77,
+              "encounters": [
+                {
+                  "method": "sky-ambush",
+                  "minLevel": 57,
+                  "maxLevel": 59,
+                  "chance": 77,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "y",
+              "maxChance": 77,
+              "encounters": [
+                {
+                  "method": "sky-ambush",
+                  "minLevel": 57,
+                  "maxLevel": 59,
+                  "chance": 77,
+                  "conditions": []
                 }
               ]
             }

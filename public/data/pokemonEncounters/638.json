@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -35,7 +35,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -65,7 +65,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
@@ -78,11 +78,58 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 896,
+        "name": "frigid-sea",
+        "displayName": "Frigid Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 880,
+          "name": "frigid-sea-area",
+          "displayName": "Frigid Sea",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-find-50-iron-will-footprints"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-find-50-iron-will-footprints"
+                  ]
                 }
               ]
             }
@@ -108,14 +155,14 @@
               "maxChance": 300,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -124,7 +171,7 @@
                   ]
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -139,14 +186,14 @@
               "maxChance": 300,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -155,7 +202,7 @@
                   ]
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -187,7 +234,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 42,
                   "maxLevel": 42,
                   "chance": 100,
@@ -200,7 +247,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 42,
                   "maxLevel": 42,
                   "chance": 100,
@@ -230,14 +277,14 @@
               "maxChance": 200,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 45,
                   "maxLevel": 45,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 65,
                   "maxLevel": 65,
                   "chance": 100,
@@ -252,14 +299,14 @@
               "maxChance": 200,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 45,
                   "maxLevel": 45,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 65,
                   "maxLevel": 65,
                   "chance": 100,

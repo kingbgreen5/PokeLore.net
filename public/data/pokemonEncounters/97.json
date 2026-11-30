@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 29,
                   "maxLevel": 29,
                   "chance": 15,
@@ -37,7 +37,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 29,
                   "maxLevel": 29,
                   "chance": 15,
@@ -59,7 +59,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 29,
                   "maxLevel": 29,
                   "chance": 100,
@@ -72,7 +72,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 29,
                   "maxLevel": 29,
                   "chance": 100,
@@ -177,12 +177,12 @@
       "areas": [
         {
           "id": 818,
-          "name": "johto-safari-zone-zone-swamp",
+          "name": "johto-safari-zone-swamp",
           "displayName": "Safari Zone Swamp",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 20,
+              "maxChance": 30,
               "encounters": [
                 {
                   "method": "walk",
@@ -190,7 +190,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -199,14 +200,25 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-forest-min-5"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 20,
+              "maxChance": 30,
               "encounters": [
                 {
                   "method": "walk",
@@ -214,7 +226,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -223,7 +236,18 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-forest-min-5"
                   ]
                 }
               ]
@@ -250,7 +274,7 @@
               "maxChance": 105,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 30,
                   "maxLevel": 30,
                   "chance": 100,
@@ -277,7 +301,7 @@
               "maxChance": 105,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 30,
                   "maxLevel": 30,
                   "chance": 100,

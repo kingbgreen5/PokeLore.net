@@ -6,15 +6,71 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 78,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 860,
       "name": "ballonlea-area",
-      "displayName": "Ballonlea Area",
+      "displayName": "Ballonlea",
       "gameIndex": 0,
       "encounterMethodRates": [],
       "pokemonEncounters": []
+    },
+    {
+      "id": 1375,
+      "name": "ballonlea-gym",
+      "displayName": "Ballonlea (Gym)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 562,
+            "name": "yamask",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/562.png",
+            "types": [
+              "ghost"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-yamask-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-yamask-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

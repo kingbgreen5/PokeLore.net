@@ -22,7 +22,7 @@
               "maxChance": 11,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 30,
                   "maxLevel": 33,
                   "chance": 11,
@@ -35,7 +35,7 @@
               "maxChance": 11,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 30,
                   "maxLevel": 33,
                   "chance": 11,
@@ -65,7 +65,7 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 28,
                   "maxLevel": 31,
                   "chance": 10,
@@ -78,7 +78,7 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 28,
                   "maxLevel": 31,
                   "chance": 10,
@@ -91,7 +91,7 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 30,
                   "maxLevel": 33,
                   "chance": 10,
@@ -104,11 +104,3206 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 30,
                   "maxLevel": 33,
                   "chance": 10,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 879,
+        "name": "ballimere-lake",
+        "displayName": "Ballimere Lake",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 859,
+          "name": "ballimere-lake-area",
+          "displayName": "Ballimere Lake",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 24,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 24,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 24,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 883,
+        "name": "bridge-field",
+        "displayName": "Bridge Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 863,
+          "name": "bridge-field-area",
+          "displayName": "Bridge Field",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 430,
+              "encounters": [
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 450,
+              "encounters": [
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 27,
+                  "maxLevel": 29,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-flying",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 55,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 889,
+        "name": "dappled-grove",
+        "displayName": "Dappled Grove",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 872,
+          "name": "dappled-grove-area",
+          "displayName": "Dappled Grove",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 15,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 15,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 190,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 13,
+                  "maxLevel": 15,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 15,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 15,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 890,
+        "name": "dusty-bowl",
+        "displayName": "Dusty Bowl",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 873,
+          "name": "dusty-bowl-area",
+          "displayName": "Dusty Bowl",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 42,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 45,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 42,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 45,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1463,
+          "name": "dusty-bowl-max-den-f",
+          "displayName": "Dusty Bowl (Max Den F)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 70,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-1-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 892,
+        "name": "east-lake-axewell",
+        "displayName": "East Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 875,
+          "name": "east-lake-axewell-area",
+          "displayName": "East Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 320,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 75,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 75,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 8,
+                  "maxLevel": 12,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 320,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 75,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 75,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 8,
+                  "maxLevel": 12,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 896,
+        "name": "frigid-sea",
+        "displayName": "Frigid Sea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 880,
+          "name": "frigid-sea-area",
+          "displayName": "Frigid Sea",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 897,
+        "name": "frostpoint-field",
+        "displayName": "Frostpoint Field",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 881,
+          "name": "frostpoint-field-area",
+          "displayName": "Frostpoint Field",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 900,
+        "name": "giants-bed",
+        "displayName": "Giant's Bed",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 884,
+          "name": "giants-bed-area",
+          "displayName": "Giant's Bed",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 40,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1041,
+        "name": "giants-cap",
+        "displayName": "Giant's Cap",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 886,
+          "name": "giants-cap-area-2",
+          "displayName": "Giant's Cap (Area 2)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 887,
+          "name": "giants-cap-area-3",
+          "displayName": "Giant's Cap (Area 3)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 29,
+                  "maxLevel": 32,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 29,
+                  "maxLevel": 32,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 120,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 29,
+                  "maxLevel": 32,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 29,
+                  "maxLevel": 32,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 885,
+          "name": "giants-cap-main",
+          "displayName": "Giant's Cap (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 150,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 150,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1455,
+          "name": "giants-cap-max-den-c",
+          "displayName": "Giant's Cap (Max Den C)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 901,
+        "name": "giants-foot",
+        "displayName": "Giant's Foot",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 888,
+          "name": "giants-foot-area",
+          "displayName": "Giant's Foot",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 902,
+        "name": "giants-mirror",
+        "displayName": "Giant's Mirror",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 889,
+          "name": "giants-mirror-main",
+          "displayName": "Giant's Mirror (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 42,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 45,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 400,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 35,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 42,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 45,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 903,
+        "name": "giants-seat",
+        "displayName": "Giant's Seat",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1418,
+          "name": "giants-seat-max-den-a",
+          "displayName": "Giant's Seat (Max Den A)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 906,
+        "name": "hammerlocke-hills",
+        "displayName": "Hammerlocke Hills",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 893,
+          "name": "hammerlocke-hills-area",
+          "displayName": "Hammerlocke Hills",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1482,
+          "name": "hammerlocke-hills-max-den-g",
+          "displayName": "Hammerlocke Hills (Max Den G)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 913,
+        "name": "lake-of-outrage",
+        "displayName": "Lake of Outrage",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 900,
+          "name": "lake-of-outrage-area",
+          "displayName": "Lake of Outrage",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 230,
+              "encounters": [
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 920,
+        "name": "motostoke-riverbank",
+        "displayName": "Motostoke Riverbank",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 908,
+          "name": "motostoke-riverbank-area",
+          "displayName": "Motostoke Riverbank",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 360,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 28,
+                  "maxLevel": 30,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 360,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 40,
+                  "maxLevel": 43,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 65,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 50,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 921,
+        "name": "north-lake-miloch",
+        "displayName": "North Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 909,
+          "name": "north-lake-miloch-area",
+          "displayName": "North Lake Miloch",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 480,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 42,
+                  "maxLevel": 45,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 42,
+                  "maxLevel": 45,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 480,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 26,
+                  "maxLevel": 28,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 42,
+                  "maxLevel": 45,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 42,
+                  "maxLevel": 45,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 922,
+        "name": "old-cemetery",
+        "displayName": "Old Cemetery",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 910,
+          "name": "old-cemetery-area",
+          "displayName": "Old Cemetery",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 36,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 18,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 18,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 36,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 18,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 18,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 928,
+        "name": "rolling-fields",
+        "displayName": "Rolling Fields",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 917,
+          "name": "rolling-fields-area-2",
+          "displayName": "Rolling Fields (Area 2)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 916,
+          "name": "rolling-fields-main",
+          "displayName": "Rolling Fields (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 250,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 250,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 7,
+                  "maxLevel": 10,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 9,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "max-den-rarity-special"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 931,
+        "name": "snowslide-slope",
+        "displayName": "Snowslide Slope",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 920,
+          "name": "snowslide-slope-area",
+          "displayName": "Snowslide Slope",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 933,
+        "name": "south-lake-miloch",
+        "displayName": "South Lake Miloch",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 922,
+          "name": "south-lake-miloch-main",
+          "displayName": "South Lake Miloch (Main Area)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 510,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 44,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 44,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 510,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 45,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 44,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 41,
+                  "maxLevel": 44,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 938,
+        "name": "stony-wilderness",
+        "displayName": "Stony Wilderness",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1444,
+          "name": "stony-wilderness-max-den-d",
+          "displayName": "Stony Wilderness (Max Den D)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 35,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 15,
+                  "maxLevel": 20,
+                  "chance": 35,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-1-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 940,
+        "name": "three-point-pass",
+        "displayName": "Three-Point Pass",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 933,
+          "name": "three-point-pass-area",
+          "displayName": "Three-Point Pass",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 50,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowing"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 65,
+                  "chance": 25,
+                  "conditions": [
+                    "weather-snowstorm"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 949,
+        "name": "west-lake-axewell",
+        "displayName": "West Lake Axewell",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 943,
+          "name": "west-lake-axewell-area",
+          "displayName": "West Lake Axewell",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 520,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 8,
+                  "maxLevel": 14,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 8,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 38,
+                  "maxLevel": 40,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 38,
+                  "maxLevel": 40,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 11,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 11,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 520,
+              "encounters": [
+                {
+                  "method": "overworld",
+                  "minLevel": 8,
+                  "maxLevel": 14,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 8,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 38,
+                  "maxLevel": 40,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 38,
+                  "maxLevel": 40,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 70,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "overworld-water",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 60,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 11,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 11,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 40,
+                  "conditions": [
+                    "weather-snowing",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 20,
+                  "conditions": [
+                    "weather-snowstorm",
+                    "story-progress-hall-of-fame"
+                  ]
                 }
               ]
             }

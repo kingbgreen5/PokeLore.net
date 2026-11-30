@@ -930,6 +930,15 @@
                 },
                 {
                   "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 1,
+                  "conditions": [
+                    "radar-on"
+                  ]
+                },
+                {
+                  "method": "walk",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
@@ -948,6 +957,15 @@
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
+                  "conditions": [
+                    "radar-on"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 1,
                   "conditions": [
                     "radar-on"
                   ]
@@ -1039,6 +1057,15 @@
                   "conditions": [
                     "slot2-sapphire"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-sapphire"
+                  ]
                 }
               ]
             },
@@ -1046,6 +1073,15 @@
               "version": "pearl",
               "maxChance": 8,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-sapphire"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 35,
@@ -1106,6 +1142,15 @@
                   "conditions": [
                     "slot2-ruby"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-ruby"
+                  ]
                 }
               ]
             },
@@ -1113,6 +1158,15 @@
               "version": "pearl",
               "maxChance": 8,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 35,
+                  "maxLevel": 35,
+                  "chance": 4,
+                  "conditions": [
+                    "slot2-ruby"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 35,
@@ -1694,7 +1748,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -1707,7 +1761,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -1720,7 +1774,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,

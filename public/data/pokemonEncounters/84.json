@@ -294,7 +294,7 @@
       "areas": [
         {
           "id": 821,
-          "name": "johto-safari-zone-zone-rocky-beach",
+          "name": "johto-safari-zone-rocky-beach",
           "displayName": "Safari Zone Rocky Beach",
           "versions": [
             {
@@ -307,7 +307,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -316,7 +317,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -325,7 +327,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -334,7 +337,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -343,7 +347,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -352,7 +357,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 }
               ]
@@ -367,7 +373,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -376,7 +383,8 @@
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -385,7 +393,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -394,7 +403,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -403,7 +413,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -412,7 +423,45 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 824,
+          "name": "johto-safari-zone-wetland",
+          "displayName": "Safari Zone Wetland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-4"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-4"
                   ]
                 }
               ]

@@ -19,15 +19,8 @@
           "versions": [
             {
               "version": "moon",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 65,
-                  "maxLevel": 65,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 65,
@@ -39,15 +32,8 @@
             },
             {
               "version": "sun",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 65,
-                  "maxLevel": 65,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 65,
@@ -76,15 +62,8 @@
           "versions": [
             {
               "version": "moon",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 65,
-                  "maxLevel": 65,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 65,
@@ -96,15 +75,8 @@
             },
             {
               "version": "sun",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 65,
-                  "maxLevel": 65,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 65,
@@ -136,14 +108,14 @@
               "maxChance": 115,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -156,17 +128,60 @@
               "maxChance": 115,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 917,
+        "name": "max-lair",
+        "displayName": "Max Lair",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 905,
+          "name": "max-lair-area",
+          "displayName": "Max Lair",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
                   "conditions": []
                 }
               ]

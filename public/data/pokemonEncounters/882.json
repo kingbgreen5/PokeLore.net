@@ -1,0 +1,136 @@
+{
+  "pokemon": {
+    "id": 882,
+    "name": "dracovish"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 873,
+        "name": "galar-route-6",
+        "displayName": "Route 6",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 849,
+          "name": "galar-route-6-area",
+          "displayName": "Route 6",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 100,
+                  "conditions": [
+                    "item-fossilized-drake",
+                    "item-fossilized-fish"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 100,
+                  "conditions": [
+                    "item-fossilized-drake",
+                    "item-fossilized-fish"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 931,
+        "name": "snowslide-slope",
+        "displayName": "Snowslide Slope",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1595,
+          "name": "snowslide-slope-max-den-i",
+          "displayName": "Snowslide Slope (Max Den I)",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 80,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 30,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 17,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 7,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-4-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

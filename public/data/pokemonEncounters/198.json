@@ -209,20 +209,30 @@
       "areas": [
         {
           "id": 818,
-          "name": "johto-safari-zone-zone-swamp",
+          "name": "johto-safari-zone-swamp",
           "displayName": "Safari Zone Swamp",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 50,
+              "maxChance": 80,
               "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 15,
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -231,7 +241,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -240,7 +251,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -249,7 +261,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -258,22 +271,53 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-5"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-5"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 50,
+              "maxChance": 80,
               "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-10"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 15,
                   "maxLevel": 15,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -282,7 +326,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -291,7 +336,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -300,7 +346,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -309,7 +356,28 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-night"
+                    "time-night",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-5"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 37,
+                  "maxLevel": 37,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-5"
                   ]
                 }
               ]

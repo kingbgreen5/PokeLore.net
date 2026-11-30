@@ -8,6 +8,18 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 16,
+      "generation": "generation-i"
+    },
+    {
+      "gameIndex": 58,
+      "generation": "generation-ii"
+    },
+    {
+      "gameIndex": 105,
+      "generation": "generation-iii"
+    },
+    {
       "gameIndex": 153,
       "generation": "generation-iv"
     }
@@ -290,6 +302,26 @@
                   "maxLevel": 14,
                   "chance": 10,
                   "conditions": [
+                    "time-day",
+                    "radio-off"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "radio-off"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
                     "time-morning",
                     "radio-off"
                   ]
@@ -301,6 +333,24 @@
                   "chance": 5,
                   "conditions": [
                     "time-day"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-day"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-morning"
                   ]
                 },
                 {
@@ -540,6 +590,24 @@
                   "chance": 5,
                   "conditions": [
                     "time-day"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-day"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-morning"
                   ]
                 },
                 {
@@ -972,6 +1040,25 @@
                   "method": "walk",
                   "minLevel": 13,
                   "maxLevel": 13,
+                  "chance": 20,
+                  "conditions": [
+                    "time-night"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "radio-off"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
                   "chance": 10,
                   "conditions": [
                     "time-night",
@@ -1114,6 +1201,15 @@
                   "conditions": [
                     "time-night"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-night"
+                  ]
                 }
               ]
             },
@@ -1136,6 +1232,15 @@
               "version": "soulsilver",
               "maxChance": 10,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 5,
+                  "conditions": [
+                    "time-night"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 15,
@@ -1373,6 +1478,26 @@
                   "chance": 10,
                   "conditions": [
                     "time-day",
+                    "radio-off"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "radio-off"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
                     "radio-off"
                   ]
                 },
@@ -2024,6 +2149,16 @@
                     "time-night",
                     "radio-off"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "radio-off"
+                  ]
                 }
               ]
             },
@@ -2138,6 +2273,16 @@
                     "time-night",
                     "radio-off"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "radio-off"
+                  ]
                 }
               ]
             }
@@ -2237,6 +2382,15 @@
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
                 }
               ]
             },
@@ -2258,6 +2412,15 @@
                   "minLevel": 14,
                   "maxLevel": 16,
                   "chance": 50,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 15,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
@@ -2325,6 +2488,15 @@
                   "conditions": [
                     "headbutt-tree-common"
                   ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
                 }
               ]
             },
@@ -2332,6 +2504,15 @@
               "version": "soulsilver",
               "maxChance": 30,
               "encounters": [
+                {
+                  "method": "headbutt",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 15,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
                 {
                   "method": "headbutt",
                   "minLevel": 11,
@@ -2403,6 +2584,15 @@
                   "conditions": [
                     "radio-hoenn"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-hoenn"
+                  ]
                 }
               ]
             },
@@ -2410,6 +2600,15 @@
               "version": "soulsilver",
               "maxChance": 20,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-hoenn"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 13,
@@ -2445,6 +2644,15 @@
                   "conditions": [
                     "radio-hoenn"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-hoenn"
+                  ]
                 }
               ]
             },
@@ -2452,6 +2660,15 @@
               "version": "soulsilver",
               "maxChance": 20,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-hoenn"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 14,
@@ -2490,6 +2707,24 @@
                 },
                 {
                   "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-sinnoh"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-sinnoh"
+                  ]
+                },
+                {
+                  "method": "walk",
                   "minLevel": 14,
                   "maxLevel": 14,
                   "chance": 10,
@@ -2507,6 +2742,24 @@
                   "method": "walk",
                   "minLevel": 13,
                   "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-sinnoh"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 10,
+                  "conditions": [
+                    "radio-sinnoh"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 14,
+                  "maxLevel": 14,
                   "chance": 10,
                   "conditions": [
                     "radio-sinnoh"
@@ -2560,9 +2813,27 @@
                 },
                 {
                   "method": "headbutt",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
                   "minLevel": 14,
                   "maxLevel": 16,
                   "chance": 10,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 5,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]
@@ -2602,9 +2873,27 @@
                 },
                 {
                   "method": "headbutt",
+                  "minLevel": 11,
+                  "maxLevel": 13,
+                  "chance": 5,
+                  "conditions": [
+                    "headbutt-tree-common"
+                  ]
+                },
+                {
+                  "method": "headbutt",
                   "minLevel": 14,
                   "maxLevel": 16,
                   "chance": 10,
+                  "conditions": [
+                    "headbutt-tree-rare"
+                  ]
+                },
+                {
+                  "method": "headbutt",
+                  "minLevel": 14,
+                  "maxLevel": 16,
+                  "chance": 5,
                   "conditions": [
                     "headbutt-tree-rare"
                   ]

@@ -12,5 +12,73 @@
       "generation": "generation-iv"
     }
   ],
-  "areas": []
+  "areas": [
+    {
+      "id": 1662,
+      "name": "snowpoint-city-north-west-house",
+      "displayName": "Snowpoint City (Northwest House)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 93,
+            "name": "haunter",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/93.png",
+            "types": [
+              "ghost",
+              "poison"
+            ]
+          },
+          "versions": [
+            {
+              "version": "diamond",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 37,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-medicham"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "pearl",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 37,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-medicham"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "platinum",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 37,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-medicham"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

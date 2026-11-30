@@ -84,6 +84,95 @@
     },
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 819,
+          "name": "johto-safari-zone-marshland",
+          "displayName": "Safari Zone Marshland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 30,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "time-night",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-plains-min-35"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 680,
         "name": "friend-safari",
         "displayName": "Friend Safari",
@@ -427,7 +516,7 @@
         {
           "id": 1352,
           "name": "unova-route-23-hidden-grotto",
-          "displayName": "Unova Route 23 (Hidden Grotto)",
+          "displayName": "Route 23 (Hidden Grotto)",
           "versions": [
             {
               "version": "black-2",
@@ -517,7 +606,7 @@
         {
           "id": 1346,
           "name": "unova-route-7-hidden-grotto",
-          "displayName": "Unova Route 7 (Hidden Grotto)",
+          "displayName": "Route 7 (Hidden Grotto)",
           "versions": [
             {
               "version": "black-2",

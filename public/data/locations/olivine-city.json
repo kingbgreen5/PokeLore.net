@@ -8,6 +8,10 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 27,
+      "generation": "generation-ii"
+    },
+    {
       "gameIndex": 132,
       "generation": "generation-iv"
     }
@@ -682,6 +686,34 @@
                   "method": "super-rod",
                   "minLevel": 40,
                   "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 40,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 20,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
                   "chance": 20,
                   "conditions": []
                 }
@@ -850,6 +882,20 @@
                   "maxLevel": 40,
                   "chance": 10,
                   "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": []
                 }
               ]
             },
@@ -909,12 +955,42 @@
               ]
             },
             {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-krabby"
+                  ]
+                }
+              ]
+            },
+            {
               "version": "silver",
               "maxChance": 100,
               "encounters": [
                 {
                   "method": "npc-trade",
                   "minLevel": 5,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-krabby"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
                   "maxLevel": 100,
                   "chance": 100,
                   "conditions": [
@@ -1441,6 +1517,13 @@
                   "maxLevel": 40,
                   "chance": 30,
                   "conditions": []
+                },
+                {
+                  "method": "super-rod",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 30,
+                  "conditions": []
                 }
               ]
             },
@@ -1482,6 +1565,58 @@
                   "chance": 30,
                   "conditions": [
                     "time-morning"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1665,
+      "name": "olivine-city-gym",
+      "displayName": "Olivine City Gym",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 208,
+            "name": "steelix",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/208.png",
+            "types": [
+              "steel",
+              "ground"
+            ]
+          },
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-any-pokemon"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-any-pokemon"
                   ]
                 }
               ]

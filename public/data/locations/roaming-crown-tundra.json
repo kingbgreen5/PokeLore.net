@@ -1,0 +1,64 @@
+{
+  "id": 1119,
+  "name": "roaming-crown-tundra",
+  "displayName": "Roaming the Crown Tundra",
+  "region": {
+    "name": "galar",
+    "displayName": "Galar"
+  },
+  "gameIndices": [],
+  "areas": [
+    {
+      "id": 1382,
+      "name": "roaming-crown-tundra-area",
+      "displayName": "The Crown Tundra",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 10169,
+            "name": "articuno-galar",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/10169.png",
+            "types": [
+              "psychic",
+              "flying"
+            ]
+          },
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "pokemon": {
+    "id": 10216,
+    "name": "flapple-gmax"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 889,
+        "name": "dappled-grove",
+        "displayName": "Dappled Grove",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1397,
+          "name": "dappled-grove-max-den-e",
+          "displayName": "Dappled Grove (Max Den E)",
+          "versions": [
+            {
+              "version": "sword",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 5,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 915,
+        "name": "loop-lagoon",
+        "displayName": "Loop Lagoon",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1531,
+          "name": "loop-lagoon-max-den-d",
+          "displayName": "Loop Lagoon (Max Den D)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 55,
+                  "maxLevel": 60,
+                  "chance": 10,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1120,
+        "name": "galar-wild-area-max-dens",
+        "displayName": "Max Dens in the Galar Wild Area",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1383,
+          "name": "galar-wild-area-max-dens-area",
+          "displayName": "All Max Dens in the Galar Wild Area",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 4,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-special",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 4,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 4,
+                  "conditions": [
+                    "max-den-rarity-special",
+                    "max-den-rating-5-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

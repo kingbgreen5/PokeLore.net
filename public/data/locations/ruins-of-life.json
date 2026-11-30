@@ -33,10 +33,10 @@
           "versions": [
             {
               "version": "moon",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
@@ -46,10 +46,10 @@
             },
             {
               "version": "sun",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
@@ -59,40 +59,26 @@
             },
             {
               "version": "ultra-moon",
-              "maxChance": 115,
+              "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
-                  "conditions": []
-                },
-                {
-                  "method": "only-one",
-                  "minLevel": 60,
-                  "maxLevel": 60,
-                  "chance": 15,
                   "conditions": []
                 }
               ]
             },
             {
               "version": "ultra-sun",
-              "maxChance": 115,
+              "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
-                  "conditions": []
-                },
-                {
-                  "method": "only-one",
-                  "minLevel": 60,
-                  "maxLevel": 60,
-                  "chance": 15,
                   "conditions": []
                 }
               ]

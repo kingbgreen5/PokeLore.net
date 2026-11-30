@@ -1,0 +1,55 @@
+{
+  "pokemon": {
+    "id": 894,
+    "name": "regieleki"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 935,
+        "name": "split-decision-ruins",
+        "displayName": "Split-Decision Ruins",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 925,
+          "name": "split-decision-ruins-area",
+          "displayName": "Split-Decision Ruins",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-choose-regieleki-pattern"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-choose-regieleki-pattern"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

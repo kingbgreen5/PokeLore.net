@@ -6,7 +6,12 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 44,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 896,
@@ -49,6 +54,49 @@
                   "maxLevel": 24,
                   "chance": 20,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 546,
+            "name": "cottonee",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/546.png",
+            "types": [
+              "grass",
+              "fairy"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 23,
+                  "maxLevel": 23,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-minccino"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 23,
+                  "maxLevel": 23,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-minccino"
+                  ]
                 }
               ]
             }

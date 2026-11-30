@@ -22,48 +22,6 @@
       "pokemonEncounters": [
         {
           "pokemon": {
-            "id": 482,
-            "name": "azelf",
-            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/482.png",
-            "types": [
-              "psychic"
-            ]
-          },
-          "versions": [
-            {
-              "version": "heartgold",
-              "maxChance": 100,
-              "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 1,
-                  "maxLevel": 1,
-                  "chance": 100,
-                  "conditions": [
-                    "other-event-arceus-in-party"
-                  ]
-                }
-              ]
-            },
-            {
-              "version": "platinum",
-              "maxChance": 100,
-              "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 1,
-                  "maxLevel": 1,
-                  "chance": 100,
-                  "conditions": [
-                    "other-event-arceus-in-party"
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "pokemon": {
             "id": 483,
             "name": "dialga",
             "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/483.png",
@@ -78,7 +36,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 1,
                   "maxLevel": 1,
                   "chance": 100,
@@ -89,11 +47,54 @@
               ]
             },
             {
-              "version": "platinum",
+              "version": "soulsilver",
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 1,
+                  "maxLevel": 1,
+                  "chance": 100,
+                  "conditions": [
+                    "other-event-arceus-in-party"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 484,
+            "name": "palkia",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/484.png",
+            "types": [
+              "water",
+              "dragon"
+            ]
+          },
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 1,
+                  "maxLevel": 1,
+                  "chance": 100,
+                  "conditions": [
+                    "other-event-arceus-in-party"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
                   "minLevel": 1,
                   "maxLevel": 1,
                   "chance": 100,
@@ -121,7 +122,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 1,
                   "maxLevel": 1,
                   "chance": 100,
@@ -132,11 +133,11 @@
               ]
             },
             {
-              "version": "platinum",
+              "version": "soulsilver",
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 1,
                   "maxLevel": 1,
                   "chance": 100,

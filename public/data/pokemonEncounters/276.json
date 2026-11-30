@@ -96,13 +96,81 @@
           "versions": [
             {
               "version": "alpha-sapphire",
-              "maxChance": 5,
+              "maxChance": 20,
               "encounters": [
                 {
                   "method": "horde",
                   "minLevel": 3,
                   "maxLevel": 3,
                   "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "omega-ruby",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "horde",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 10,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 7,
+                  "maxLevel": 7,
+                  "chance": 5,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1208,
+          "name": "hoenn-route-104-south-oras",
+          "displayName": "Hoenn Route 104 South Oras",
+          "versions": [
+            {
+              "version": "alpha-sapphire",
+              "maxChance": 5,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 3,
+                  "maxLevel": 3,
+                  "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 1,
                   "conditions": []
                 }
               ]
@@ -112,10 +180,17 @@
               "maxChance": 5,
               "encounters": [
                 {
-                  "method": "horde",
+                  "method": "walk",
                   "minLevel": 3,
                   "maxLevel": 3,
-                  "chance": 5,
+                  "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 5,
+                  "maxLevel": 5,
+                  "chance": 1,
                   "conditions": []
                 }
               ]

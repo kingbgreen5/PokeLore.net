@@ -65,7 +65,7 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 24,
                   "maxLevel": 27,
                   "chance": 10,
@@ -78,7 +78,7 @@
               "maxChance": 10,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 24,
                   "maxLevel": 27,
                   "chance": 10,
@@ -91,7 +91,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 25,
                   "maxLevel": 28,
                   "chance": 10,
@@ -111,7 +111,7 @@
               "maxChance": 30,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 25,
                   "maxLevel": 28,
                   "chance": 10,
@@ -123,6 +123,592 @@
                   "maxLevel": 28,
                   "chance": 20,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 887,
+        "name": "courageous-cavern",
+        "displayName": "Courageous Cavern",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1526,
+          "name": "courageous-cavern-max-den-e",
+          "displayName": "Courageous Cavern (Max Den E)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1490,
+          "name": "fields-of-honor-max-den-g",
+          "displayName": "Fields of Honor (Max Den G)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 932,
+        "name": "soothing-wetlands",
+        "displayName": "Soothing Wetlands",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 921,
+          "name": "soothing-wetlands-area",
+          "displayName": "Soothing Wetlands",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-before-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-fog",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-raining",
+                    "story-progress-hall-of-fame"
+                  ]
+                },
+                {
+                  "method": "wanderer",
+                  "minLevel": 60,
+                  "maxLevel": 60,
+                  "chance": 100,
+                  "conditions": [
+                    "weather-thunderstorm",
+                    "story-progress-hall-of-fame"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1502,
+          "name": "soothing-wetlands-max-den-i",
+          "displayName": "Soothing Wetlands (Max Den I)",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 130,
+              "encounters": [
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 25,
+                  "maxLevel": 30,
+                  "chance": 20,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-2-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-rare",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 35,
+                  "maxLevel": 40,
+                  "chance": 15,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-3-star"
+                  ]
+                },
+                {
+                  "method": "max-raid",
+                  "minLevel": 45,
+                  "maxLevel": 50,
+                  "chance": 25,
+                  "conditions": [
+                    "max-den-rarity-common",
+                    "max-den-rating-4-star"
+                  ]
                 }
               ]
             }
@@ -250,7 +836,7 @@
       "areas": [
         {
           "id": 819,
-          "name": "johto-safari-zone-zone-marshland",
+          "name": "johto-safari-zone-marshland",
           "displayName": "Safari Zone Marshland",
           "versions": [
             {
@@ -262,49 +848,63 @@
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 7,
                   "maxLevel": 7,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 8,
                   "maxLevel": 8,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             },
@@ -317,49 +917,63 @@
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 7,
                   "maxLevel": 7,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 8,
                   "maxLevel": 8,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             }
@@ -367,102 +981,180 @@
         },
         {
           "id": 816,
-          "name": "johto-safari-zone-zone-meadow",
+          "name": "johto-safari-zone-meadow",
           "displayName": "Safari Zone Meadow",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 80,
+              "maxChance": 110,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "good-rod",
+                  "minLevel": 27,
+                  "maxLevel": 27,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-5"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-2"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 16,
+                  "maxLevel": 16,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 38,
                   "maxLevel": 38,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 80,
+              "maxChance": 110,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "good-rod",
+                  "minLevel": 27,
+                  "maxLevel": 27,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-5"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-2"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 16,
+                  "maxLevel": 16,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 38,
                   "maxLevel": 38,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             }
@@ -470,7 +1162,7 @@
         },
         {
           "id": 821,
-          "name": "johto-safari-zone-zone-rocky-beach",
+          "name": "johto-safari-zone-rocky-beach",
           "displayName": "Safari Zone Rocky Beach",
           "versions": [
             {
@@ -482,14 +1174,18 @@
                   "minLevel": 16,
                   "maxLevel": 16,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "surf",
                   "minLevel": 17,
                   "maxLevel": 17,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             },
@@ -502,14 +1198,18 @@
                   "minLevel": 16,
                   "maxLevel": 16,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "surf",
                   "minLevel": 17,
                   "maxLevel": 17,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             }
@@ -517,102 +1217,162 @@
         },
         {
           "id": 824,
-          "name": "johto-safari-zone-zone-wetland",
+          "name": "johto-safari-zone-wetland",
           "displayName": "Safari Zone Wetland",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 80,
+              "maxChance": 100,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-2"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 80,
+              "maxChance": 100,
               "encounters": [
                 {
                   "method": "good-rod",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "good-rod",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-2"
+                  ]
+                },
+                {
+                  "method": "old-rod",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-3"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 35,
                   "maxLevel": 35,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 36,
                   "maxLevel": 36,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 },
                 {
                   "method": "super-rod",
                   "minLevel": 37,
                   "maxLevel": 37,
                   "chance": 10,
-                  "conditions": []
+                  "conditions": [
+                    "johto-safari-blocks-inactive"
+                  ]
                 }
               ]
             }

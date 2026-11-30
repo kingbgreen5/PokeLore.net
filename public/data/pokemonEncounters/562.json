@@ -6,6 +6,53 @@
   "locations": [
     {
       "location": {
+        "id": 880,
+        "name": "ballonlea",
+        "displayName": "Ballonlea",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1375,
+          "name": "ballonlea-gym",
+          "displayName": "Ballonlea (Gym)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-yamask-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 36,
+                  "maxLevel": 36,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-yamask-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 377,
         "name": "relic-castle",
         "displayName": "Relic Castle",

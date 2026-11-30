@@ -22,7 +22,7 @@
               "maxChance": 120,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -42,7 +42,7 @@
               "maxChance": 120,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -80,6 +80,100 @@
                   "maxLevel": 45,
                   "chance": 20,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 893,
+        "name": "fields-of-honor",
+        "displayName": "Fields of Honor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 876,
+          "name": "fields-of-honor-area",
+          "displayName": "Fields of Honor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 30,
+                  "maxLevel": 30,
+                  "chance": 100,
+                  "conditions": [
+                    "alolan-diglett-found-75"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 30,
+                  "maxLevel": 30,
+                  "chance": 100,
+                  "conditions": [
+                    "alolan-diglett-found-75"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1116,
+        "name": "isle-of-armor-caves",
+        "displayName": "Random caves across the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1376,
+          "name": "isle-of-armor-caves-area",
+          "displayName": "Random caves across the Isle of Armor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-exeggutor"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-exeggutor"
+                  ]
                 }
               ]
             }

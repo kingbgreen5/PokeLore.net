@@ -1,0 +1,55 @@
+{
+  "pokemon": {
+    "id": 891,
+    "name": "kubfu"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 916,
+        "name": "master-dojo",
+        "displayName": "Master Dojo",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 904,
+          "name": "master-dojo-area",
+          "displayName": "Master Dojo",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-master-dojo-complete-third-trial"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 10,
+                  "maxLevel": 10,
+                  "chance": 100,
+                  "conditions": [
+                    "story-progress-master-dojo-complete-third-trial"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

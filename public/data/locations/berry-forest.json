@@ -6,7 +6,12 @@
     "name": "kanto",
     "displayName": "Kanto"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 176,
+      "generation": "generation-iii"
+    }
+  ],
   "areas": [
     {
       "id": 495,
@@ -632,7 +637,7 @@
               "maxChance": 105,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 30,
                   "maxLevel": 30,
                   "chance": 100,
@@ -659,7 +664,7 @@
               "maxChance": 105,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 30,
                   "maxLevel": 30,
                   "chance": 100,

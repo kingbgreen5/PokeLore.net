@@ -22,7 +22,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 6,
                   "maxLevel": 9,
                   "chance": 15,
@@ -35,7 +35,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 6,
                   "maxLevel": 9,
                   "chance": 15,
@@ -158,6 +158,143 @@
     },
     {
       "location": {
+        "id": 917,
+        "name": "max-lair",
+        "displayName": "Max Lair",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 905,
+          "name": "max-lair-area",
+          "displayName": "Max Lair",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "dynamax-adventure",
+                  "minLevel": 65,
+                  "maxLevel": 65,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 1116,
+        "name": "isle-of-armor-caves",
+        "displayName": "Random caves across the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1376,
+          "name": "isle-of-armor-caves-area",
+          "displayName": "Random caves across the Isle of Armor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-mr-mime-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-mr-mime-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 934,
+        "name": "spikemuth",
+        "displayName": "Spikemuth",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 924,
+          "name": "spikemuth-area",
+          "displayName": "Spikemuth",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-obstagoon"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-obstagoon"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 814,
         "name": "johto-safari-zone",
         "displayName": "Johto Safari Zone",
@@ -166,12 +303,12 @@
       "areas": [
         {
           "id": 817,
-          "name": "johto-safari-zone-zone-forest",
+          "name": "johto-safari-zone-forest",
           "displayName": "Safari Zone Forest",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 40,
+              "maxChance": 50,
               "encounters": [
                 {
                   "method": "walk",
@@ -179,7 +316,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -188,7 +326,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -197,7 +336,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -206,14 +346,24 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-3"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 40,
+              "maxChance": 50,
               "encounters": [
                 {
                   "method": "walk",
@@ -221,7 +371,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -230,7 +381,8 @@
                   "maxLevel": 16,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -239,7 +391,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -248,7 +401,17 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 45,
+                  "maxLevel": 45,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-3"
                   ]
                 }
               ]
@@ -595,6 +758,36 @@
                 {
                   "method": "npc-trade",
                   "minLevel": 8,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-abra"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "firered",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 5,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-abra"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "leafgreen",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 5,
                   "maxLevel": 100,
                   "chance": 100,
                   "conditions": [

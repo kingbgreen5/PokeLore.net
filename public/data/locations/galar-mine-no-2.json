@@ -6,7 +6,12 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 54,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 883,
@@ -185,7 +190,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -198,7 +203,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -432,7 +437,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 100,
@@ -445,7 +450,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 24,
                   "maxLevel": 24,
                   "chance": 100,
@@ -471,7 +476,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "overworld-special",
+                  "method": "wanderer",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -484,7 +489,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "overworld-special",
+                  "method": "wanderer",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,

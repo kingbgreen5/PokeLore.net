@@ -14,20 +14,20 @@
       "areas": [
         {
           "id": 816,
-          "name": "johto-safari-zone-zone-meadow",
+          "name": "johto-safari-zone-meadow",
           "displayName": "Safari Zone Meadow",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 20,
+              "maxChance": 40,
               "encounters": [
                 {
-                  "method": "walk",
-                  "minLevel": 17,
-                  "maxLevel": 17,
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "johto-safari-blocks-water-min-3"
                   ]
                 },
                 {
@@ -36,22 +36,42 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-8"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 20,
+              "maxChance": 40,
               "encounters": [
                 {
-                  "method": "walk",
-                  "minLevel": 17,
-                  "maxLevel": 17,
+                  "method": "surf",
+                  "minLevel": 47,
+                  "maxLevel": 47,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "johto-safari-blocks-water-min-3"
                   ]
                 },
                 {
@@ -60,7 +80,27 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 17,
+                  "maxLevel": 17,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-8"
                   ]
                 }
               ]

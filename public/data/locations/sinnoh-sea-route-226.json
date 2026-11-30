@@ -554,6 +554,15 @@
                   "conditions": [
                     "radar-on"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 22,
+                  "maxLevel": 22,
+                  "chance": 1,
+                  "conditions": [
+                    "radar-on"
+                  ]
                 }
               ]
             },
@@ -569,6 +578,15 @@
                   "conditions": [
                     "radar-on"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 22,
+                  "maxLevel": 22,
+                  "chance": 1,
+                  "conditions": [
+                    "radar-on"
+                  ]
                 }
               ]
             },
@@ -576,6 +594,15 @@
               "version": "platinum",
               "maxChance": 2,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 1,
+                  "conditions": [
+                    "radar-on"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 47,
@@ -911,6 +938,15 @@
                   "conditions": [
                     "swarm-yes"
                   ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 52,
+                  "maxLevel": 52,
+                  "chance": 20,
+                  "conditions": [
+                    "swarm-yes"
+                  ]
                 }
               ]
             },
@@ -918,6 +954,15 @@
               "version": "pearl",
               "maxChance": 40,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 52,
+                  "maxLevel": 52,
+                  "chance": 20,
+                  "conditions": [
+                    "swarm-yes"
+                  ]
+                },
                 {
                   "method": "walk",
                   "minLevel": 52,
@@ -1663,6 +1708,72 @@
                   "maxLevel": 50,
                   "chance": 15,
                   "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1663,
+      "name": "sinnoh-sea-route-226-island-house",
+      "displayName": "Route 226 (Island House)",
+      "gameIndex": 0,
+      "encounterMethodRates": [],
+      "pokemonEncounters": [
+        {
+          "pokemon": {
+            "id": 129,
+            "name": "magikarp",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/129.png",
+            "types": [
+              "water"
+            ]
+          },
+          "versions": [
+            {
+              "version": "diamond",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-finneon"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "pearl",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-finneon"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "platinum",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-finneon"
+                  ]
                 }
               ]
             }

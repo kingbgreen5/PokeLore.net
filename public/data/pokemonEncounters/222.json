@@ -352,6 +352,38 @@
     },
     {
       "location": {
+        "id": 1116,
+        "name": "isle-of-armor-caves",
+        "displayName": "Random caves across the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1376,
+          "name": "isle-of-armor-caves-area",
+          "displayName": "Random caves across the Isle of Armor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-corsola-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 434,
         "name": "ever-grande-city",
         "displayName": "Ever Grande City",
@@ -2317,7 +2349,7 @@
         {
           "id": 1350,
           "name": "unova-route-18-hidden-grotto",
-          "displayName": "Unova Route 18 (Hidden Grotto)",
+          "displayName": "Route 18 (Hidden Grotto)",
           "versions": [
             {
               "version": "black-2",

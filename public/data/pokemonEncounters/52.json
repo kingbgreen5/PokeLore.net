@@ -6,6 +6,100 @@
   "locations": [
     {
       "location": {
+        "id": 1116,
+        "name": "isle-of-armor-caves",
+        "displayName": "Random caves across the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1376,
+          "name": "isle-of-armor-caves-area",
+          "displayName": "Random caves across the Isle of Armor",
+          "versions": [
+            {
+              "version": "the-isle-of-armor-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-isle-of-armor-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 15,
+                  "maxLevel": 15,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 945,
+        "name": "turffield",
+        "displayName": "Turffield",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1374,
+          "name": "turffield-gym",
+          "displayName": "Turffield (Gym)",
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 18,
+                  "maxLevel": 18,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-meowth-galar"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 813,
         "name": "hoenn-battle-frontier",
         "displayName": "Hoenn Battle Frontier",

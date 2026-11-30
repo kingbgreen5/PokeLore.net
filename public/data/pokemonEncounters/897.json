@@ -1,0 +1,57 @@
+{
+  "pokemon": {
+    "id": 897,
+    "name": "spectrier"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 888,
+        "name": "crown-shrine",
+        "displayName": "Crown Shrine",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 871,
+          "name": "crown-shrine-area",
+          "displayName": "Crown Shrine",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 75,
+                  "maxLevel": 75,
+                  "chance": 100,
+                  "conditions": [
+                    "other-grow-shaderoot-carrot",
+                    "item-reins-of-unity"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 75,
+                  "maxLevel": 75,
+                  "chance": 100,
+                  "conditions": [
+                    "other-grow-shaderoot-carrot",
+                    "item-reins-of-unity"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

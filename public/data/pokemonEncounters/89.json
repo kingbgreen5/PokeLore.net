@@ -6,6 +6,71 @@
   "locations": [
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 819,
+          "name": "johto-safari-zone-marshland",
+          "displayName": "Safari Zone Marshland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-16"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-8"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 20,
+              "encounters": [
+                {
+                  "method": "surf",
+                  "minLevel": 48,
+                  "maxLevel": 48,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-16"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-water-min-8"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 680,
         "name": "friend-safari",
         "displayName": "Friend Safari",
@@ -1671,7 +1736,7 @@
         {
           "id": 1347,
           "name": "unova-route-9-hidden-grotto",
-          "displayName": "Unova Route 9 (Hidden Grotto)",
+          "displayName": "Route 9 (Hidden Grotto)",
           "versions": [
             {
               "version": "black-2",

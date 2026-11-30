@@ -6,7 +6,12 @@
     "name": "hoenn",
     "displayName": "Hoenn"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 199,
+      "generation": "generation-iii"
+    }
+  ],
   "areas": [
     {
       "id": 438,
@@ -39,6 +44,13 @@
               "version": "emerald",
               "maxChance": 50,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 10,
+                  "conditions": []
+                },
                 {
                   "method": "walk",
                   "minLevel": 20,
@@ -92,6 +104,13 @@
               "version": "emerald",
               "maxChance": 50,
               "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 20,
+                  "maxLevel": 20,
+                  "chance": 10,
+                  "conditions": []
+                },
                 {
                   "method": "walk",
                   "minLevel": 20,

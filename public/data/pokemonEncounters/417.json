@@ -6,6 +6,90 @@
   "locations": [
     {
       "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 818,
+          "name": "johto-safari-zone-swamp",
+          "displayName": "Safari Zone Swamp",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-10"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 47,
+                  "maxLevel": 47,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-plains-min-10"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 824,
+          "name": "johto-safari-zone-wetland",
+          "displayName": "Safari Zone Wetland",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 43,
+                  "maxLevel": 43,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-8"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 43,
+                  "maxLevel": 43,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-forest-min-8"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 680,
         "name": "friend-safari",
         "displayName": "Friend Safari",
@@ -367,7 +451,7 @@
         {
           "id": 1341,
           "name": "unova-route-3-hidden-grotto-dark-grass",
-          "displayName": "Unova Route 3 (Hidden Grotto – Dark Grass)",
+          "displayName": "Route 3 (Hidden Grotto – Dark Grass)",
           "versions": [
             {
               "version": "black-2",

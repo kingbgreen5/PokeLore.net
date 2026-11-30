@@ -101,7 +101,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 20,
                   "maxLevel": 23,
                   "chance": 15,
@@ -114,7 +114,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 20,
                   "maxLevel": 23,
                   "chance": 15,
@@ -176,15 +176,8 @@
           "versions": [
             {
               "version": "moon",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 55,
-                  "maxLevel": 55,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 55,
@@ -196,15 +189,8 @@
             },
             {
               "version": "sun",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 55,
-                  "maxLevel": 55,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 55,

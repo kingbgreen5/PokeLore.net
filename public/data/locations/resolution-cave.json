@@ -62,7 +62,7 @@
               "maxChance": 55,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 56,
                   "maxLevel": 59,
                   "chance": 15,
@@ -82,7 +82,7 @@
               "maxChance": 55,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 56,
                   "maxLevel": 59,
                   "chance": 15,
@@ -115,7 +115,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 54,
                   "maxLevel": 57,
                   "chance": 15,
@@ -128,7 +128,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 54,
                   "maxLevel": 57,
                   "chance": 15,
@@ -141,7 +141,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 56,
                   "maxLevel": 59,
                   "chance": 15,
@@ -154,7 +154,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "sos-encounter",
+                  "method": "sos",
                   "minLevel": 56,
                   "maxLevel": 59,
                   "chance": 15,
@@ -257,7 +257,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -270,7 +270,7 @@
               "maxChance": 15,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -293,15 +293,8 @@
           "versions": [
             {
               "version": "moon",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 70,
-                  "maxLevel": 70,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 70,
@@ -313,15 +306,8 @@
             },
             {
               "version": "sun",
-              "maxChance": 200,
+              "maxChance": 100,
               "encounters": [
-                {
-                  "method": "only-one",
-                  "minLevel": 70,
-                  "maxLevel": 70,
-                  "chance": 100,
-                  "conditions": []
-                },
                 {
                   "method": "walk",
                   "minLevel": 70,

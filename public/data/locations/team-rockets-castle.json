@@ -6,7 +6,12 @@
     "name": "alola",
     "displayName": "Alola"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 224,
+      "generation": "generation-vii"
+    }
+  ],
   "areas": [
     {
       "id": 1161,
@@ -30,14 +35,14 @@
               "maxChance": 115,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,
@@ -50,14 +55,14 @@
               "maxChance": 115,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 100,
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 60,
                   "maxLevel": 60,
                   "chance": 15,

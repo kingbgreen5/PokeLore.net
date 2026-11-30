@@ -6,7 +6,12 @@
     "name": "kanto",
     "displayName": "Kanto"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 175,
+      "generation": "generation-iii"
+    }
+  ],
   "areas": [
     {
       "id": 488,
@@ -2226,9 +2231,30 @@
                 },
                 {
                   "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 1,
                   "conditions": []
                 },
                 {
@@ -2253,9 +2279,30 @@
                 },
                 {
                   "method": "walk",
+                  "minLevel": 38,
+                  "maxLevel": 38,
+                  "chance": 5,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 4,
+                  "conditions": []
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 40,
+                  "maxLevel": 40,
+                  "chance": 1,
                   "conditions": []
                 },
                 {
@@ -2576,7 +2623,14 @@
               "maxChance": 200,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,
@@ -2589,7 +2643,14 @@
               "maxChance": 200,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 50,
+                  "maxLevel": 50,
+                  "chance": 100,
+                  "conditions": []
+                },
+                {
+                  "method": "static",
                   "minLevel": 50,
                   "maxLevel": 50,
                   "chance": 100,

@@ -203,8 +203,6 @@ function enrichPokemon(resource, localPokemon) {
 }
 
 function buildEncounterDetails(details = []) {
-  const seen = new Set();
-
   return details
     .map(detail => ({
       method:
@@ -219,16 +217,6 @@ function buildEncounterDetails(details = []) {
           condition => condition.name
         ) ?? []
     }))
-    .filter(detail => {
-      const key = JSON.stringify(detail);
-
-      if (seen.has(key)) {
-        return false;
-      }
-
-      seen.add(key);
-      return true;
-    })
     .sort(compareEncounterDetails);
 }
 

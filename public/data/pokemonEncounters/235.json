@@ -242,12 +242,12 @@
       "areas": [
         {
           "id": 815,
-          "name": "johto-safari-zone-zone-plains",
+          "name": "johto-safari-zone-plains",
           "displayName": "Safari Zone Plains",
           "versions": [
             {
               "version": "heartgold",
-              "maxChance": 20,
+              "maxChance": 40,
               "encounters": [
                 {
                   "method": "walk",
@@ -255,7 +255,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -264,14 +265,35 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-3"
                   ]
                 }
               ]
             },
             {
               "version": "soulsilver",
-              "maxChance": 20,
+              "maxChance": 40,
               "encounters": [
                 {
                   "method": "walk",
@@ -279,7 +301,8 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-day"
+                    "time-day",
+                    "johto-safari-blocks-inactive"
                   ]
                 },
                 {
@@ -288,7 +311,28 @@
                   "maxLevel": 17,
                   "chance": 10,
                   "conditions": [
-                    "time-morning"
+                    "time-morning",
+                    "johto-safari-blocks-inactive"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-day",
+                    "johto-safari-blocks-forest-min-3"
+                  ]
+                },
+                {
+                  "method": "walk",
+                  "minLevel": 41,
+                  "maxLevel": 41,
+                  "chance": 10,
+                  "conditions": [
+                    "time-morning",
+                    "johto-safari-blocks-forest-min-3"
                   ]
                 }
               ]

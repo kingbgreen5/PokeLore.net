@@ -6,7 +6,12 @@
     "name": "galar",
     "displayName": "Galar"
   },
-  "gameIndices": [],
+  "gameIndices": [
+    {
+      "gameIndex": 40,
+      "generation": "generation-viii"
+    }
+  ],
   "areas": [
     {
       "id": 848,
@@ -569,7 +574,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 22,
                   "maxLevel": 22,
                   "chance": 100,
@@ -582,7 +587,7 @@
               "maxChance": 100,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 22,
                   "maxLevel": 22,
                   "chance": 100,
@@ -663,6 +668,45 @@
                   "minLevel": 16,
                   "maxLevel": 18,
                   "chance": 10,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "pokemon": {
+            "id": 848,
+            "name": "toxel",
+            "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/848.png",
+            "types": [
+              "electric",
+              "poison"
+            ]
+          },
+          "versions": [
+            {
+              "version": "shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 1,
+                  "maxLevel": 1,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "gift",
+                  "minLevel": 1,
+                  "maxLevel": 1,
+                  "chance": 100,
                   "conditions": []
                 }
               ]

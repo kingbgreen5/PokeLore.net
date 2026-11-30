@@ -8,6 +8,10 @@
   },
   "gameIndices": [
     {
+      "gameIndex": 41,
+      "generation": "generation-ii"
+    },
+    {
       "gameIndex": 136,
       "generation": "generation-iv"
     }
@@ -401,6 +405,36 @@
           "versions": [
             {
               "version": "crystal",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 30,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-dragonair"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 30,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-dragonair"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
               "maxChance": 100,
               "encounters": [
                 {

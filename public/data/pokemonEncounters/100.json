@@ -29,7 +29,7 @@
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -42,7 +42,7 @@
               "maxChance": 649,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -97,7 +97,7 @@
                   "conditions": []
                 },
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -110,7 +110,7 @@
               "maxChance": 649,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -158,7 +158,7 @@
               "maxChance": 349,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -206,7 +206,7 @@
               "maxChance": 300,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 25,
                   "maxLevel": 25,
                   "chance": 100,
@@ -371,6 +371,96 @@
     },
     {
       "location": {
+        "id": 458,
+        "name": "hoenn-route-110",
+        "displayName": "Route 110",
+        "region": "hoenn"
+      },
+      "areas": [
+        {
+          "id": 402,
+          "name": "hoenn-route-110-area",
+          "displayName": "Road 110",
+          "versions": [
+            {
+              "version": "alpha-sapphire",
+              "maxChance": 4,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 4,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "omega-ruby",
+              "maxChance": 4,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 13,
+                  "maxLevel": 13,
+                  "chance": 4,
+                  "conditions": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
+        "id": 814,
+        "name": "johto-safari-zone",
+        "displayName": "Johto Safari Zone",
+        "region": "johto"
+      },
+      "areas": [
+        {
+          "id": 818,
+          "name": "johto-safari-zone-swamp",
+          "displayName": "Safari Zone Swamp",
+          "versions": [
+            {
+              "version": "heartgold",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-10"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 10,
+              "encounters": [
+                {
+                  "method": "walk",
+                  "minLevel": 42,
+                  "maxLevel": 42,
+                  "chance": 10,
+                  "conditions": [
+                    "johto-safari-blocks-peak-min-10"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "location": {
         "id": 85,
         "name": "olivine-city",
         "displayName": "Olivine City",
@@ -413,12 +503,42 @@
               ]
             },
             {
+              "version": "heartgold",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-krabby"
+                  ]
+                }
+              ]
+            },
+            {
               "version": "silver",
               "maxChance": 100,
               "encounters": [
                 {
                   "method": "npc-trade",
                   "minLevel": 5,
+                  "maxLevel": 100,
+                  "chance": 100,
+                  "conditions": [
+                    "trade-krabby"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "npc-trade",
+                  "minLevel": 1,
                   "maxLevel": 100,
                   "chance": 100,
                   "conditions": [
@@ -449,7 +569,7 @@
               "maxChance": 800,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 100,
@@ -462,7 +582,7 @@
               "maxChance": 800,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 100,
@@ -475,20 +595,7 @@
               "maxChance": 600,
               "encounters": [
                 {
-                  "method": "only-one",
-                  "minLevel": 23,
-                  "maxLevel": 23,
-                  "chance": 100,
-                  "conditions": []
-                }
-              ]
-            },
-            {
-              "version": "platinum",
-              "maxChance": 600,
-              "encounters": [
-                {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 100,
@@ -501,7 +608,20 @@
               "maxChance": 800,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
+                  "minLevel": 23,
+                  "maxLevel": 23,
+                  "chance": 100,
+                  "conditions": []
+                }
+              ]
+            },
+            {
+              "version": "soulsilver",
+              "maxChance": 600,
+              "encounters": [
+                {
+                  "method": "static",
                   "minLevel": 23,
                   "maxLevel": 23,
                   "chance": 100,
@@ -531,7 +651,7 @@
               "maxChance": 630,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -578,7 +698,7 @@
               "maxChance": 630,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -651,7 +771,7 @@
               "maxChance": 630,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -678,7 +798,7 @@
               "maxChance": 630,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,
@@ -705,7 +825,7 @@
               "maxChance": 620,
               "encounters": [
                 {
-                  "method": "only-one",
+                  "method": "static",
                   "minLevel": 40,
                   "maxLevel": 40,
                   "chance": 100,

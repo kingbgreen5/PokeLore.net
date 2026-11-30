@@ -1,0 +1,55 @@
+{
+  "pokemon": {
+    "id": 10171,
+    "name": "moltres-galar"
+  },
+  "locations": [
+    {
+      "location": {
+        "id": 1118,
+        "name": "roaming-isle-of-armor",
+        "displayName": "Roaming the Isle of Armor",
+        "region": "galar"
+      },
+      "areas": [
+        {
+          "id": 1381,
+          "name": "roaming-isle-of-armor-area",
+          "displayName": "The Isle of Armor",
+          "versions": [
+            {
+              "version": "the-crown-tundra-shield",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            },
+            {
+              "version": "the-crown-tundra-sword",
+              "maxChance": 100,
+              "encounters": [
+                {
+                  "method": "static",
+                  "minLevel": 70,
+                  "maxLevel": 70,
+                  "chance": 100,
+                  "conditions": [
+                    "other-witness-galarian-bird-fight"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
