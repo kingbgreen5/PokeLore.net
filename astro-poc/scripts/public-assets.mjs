@@ -11,6 +11,11 @@ import { getPokemonCardSources, getPokemonDetailSources, getPokemonSizeCompariso
 // One allowlist for development serving and production copying.
 export function publicAssets() {
   const paths = new Set([
+    // The type size chart uses these at runtime to calculate each sprite's
+    // visible width and transparent bottom padding. They must be available in
+    // both Astro development and the static deployment.
+    '/data/pokemonSpriteBounds.json',
+    '/data/pokemonSpriteCorrections.json',
     '/images/etsy/viridian-forest-tee.png',
     '/images/etsy/mt-coronet-national-park-tee.png',
     '/images/maps/mt-coronet-feebas-lake.png',

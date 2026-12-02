@@ -55,7 +55,15 @@ export function typeModel(slug) {
   const name = formatTypeName(slug);
   const pokemon = sortPokemon(Object.keys(routes.byName).map(canonicalPokemon).filter(row => row?.types?.includes(slug)));
   const moves = moveIndex.filter(move => move.type === slug).map(move => ({ slug: move.name, name: move.displayName ?? formatTypeName(move.name), category: move.category, power: move.power, accuracy: move.accuracy, pp: move.pp, generation: move.generation }));
-  const abilities = (typeAbilities[slug] ?? []).map(ability => ({ slug: ability.name, name: ability.displayName ?? formatTypeName(ability.name), shortEffect: ability.shortEffect ?? '', pokemonCount: ability.pokemonCount ?? 0 }));
+  const abilities = (typeAbilities[slug] ?? [])
+    .map(ability => ({
+      slug: ability.name,
+      name: ability.displayName ?? formatTypeName(ability.name),
+      // This is the same concise in-game effect shown in the Ability Database.
+      shortEffect: ability.shortEffect ?? '',
+      pokemonCount: ability.pokemonCount ?? 0
+    }))
+    .sort((a, b) => b.pokemonCount - a.pokemonCount || a.name.localeCompare(b.name));
   const canonical = `https://pokelore.net/type/${slug}`;
   const description = `Explore ${name}-type Pokémon, moves, strengths, weaknesses, and type matchups.`;
   const structuredData = { '@context': 'https://schema.org', '@graph': [
